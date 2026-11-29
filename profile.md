@@ -74,7 +74,8 @@ Other: Mathematica, Jupyter
 - **PostgreSQL:** extremely proficient; 5 years: SQL, full database management, schema migrations (Flyway) and maintenance.
 - **AWS:** comfortable; 5 years total, 2–3 of them dedicated and the rest more ancillary.
 - **Terraform:** some experience, used for deployments / CI/CD on some projects at Apple.
-- TODO: which employers/projects the AWS and Postgres work was on (needed before writing it as a resume bullet).
+- Where: Kubernetes at Apple for all three years, plus some at DIRECTV. AWS at both DIRECTV and Apple.
+- TODO: which employer/project the PostgreSQL work was on (needed before writing it as a resume bullet).
 
 ## Projects / open source
 

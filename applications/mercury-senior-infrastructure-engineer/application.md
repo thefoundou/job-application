@@ -12,8 +12,8 @@ Greenhouse (checked via public questions API; form not opened).
 | Cover letter (optional) | Ryan_Foundoulis_CV_Mercury_Infra_2026-11-29.pdf |
 | LinkedIn | https://www.linkedin.com/in/ryan-foundoulis/ |
 | Portfolio / Website | https://github.com/thefoundou/ (Ryan to confirm) |
-| AWS experience in production (required select) | **Ryan to answer** — profile lists no AWS; pick the lowest honest option |
-| Kubernetes experience in production (required select) | **Ryan to answer** — profile: Kubernetes manifests + CI/CD for a service taken to production; choose the option that honestly matches |
+| AWS experience in production (required select) | **Ryan to answer** — 5 yrs total, 2–3 dedicated (Apple + DIRECTV); pick the option that matches |
+| Kubernetes experience in production (required select) | **Ryan to answer** — 3–4 yrs full app ownership (entire CI/CD, pods, contexts) at Apple + some at DIRECTV; pick the option that matches |
 | Based in US, Canada or Mexico? | Yes (US) |
 | Require visa sponsorship now or in the future? | No |
 | From where do you intend to work? | Los Angeles, CA remotely until relocating to New York City in March 2027 |

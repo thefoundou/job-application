@@ -95,7 +95,7 @@
   "skills": [
     {
       "label": "Infrastructure",
-      "value": "Kubernetes, CI/CD, Jenkins, Linux, Cloudflare Workers"
+      "value": "Kubernetes, AWS, Terraform, CI/CD, Jenkins, Linux, Cloudflare Workers"
     },
     {
       "label": "AI & auth",
