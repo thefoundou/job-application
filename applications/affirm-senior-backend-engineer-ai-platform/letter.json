@@ -1,0 +1,12 @@
+{
+  "date": "November 28, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (AI Platform)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "Your AI Platform team is building governed interfaces to models, tools and agents, with an on-behalf-of identity model for tool access. That is the problem I've spent the past year on, and I'd like to work on it at Affirm's scale.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I architected and stood up an org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding, so tools act with the calling user's identity. I also built event-driven backend systems: a media-asset search platform serving data from 4 source systems, and a transactional-outbox-to-Kafka index refresh that replaced full reindexing with per-asset updates after a backfill of about 2.5M rows. I took a new service to production on Kubernetes with CI/CD, and I added integration test suites and coverage gates across the team.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

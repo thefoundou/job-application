@@ -1,0 +1,12 @@
+{
+  "date": "November 28, 2026",
+  "company": "Betterment",
+  "role": "Sr. Software Engineer – API & Auth Platform",
+  "greeting": "Dear Betterment hiring team,",
+  "paragraphs": [
+    "Your API & Auth Platform role describes work I already do: a shared GraphQL platform, modern authentication, and secure first-party MCP access to internal APIs. I'd like to do it for a product that helps people build wealth, in a regulated setting where getting auth right matters.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I architected an org-wide MCP server with simple application onboarding and user-level tool permissions, secured with OIDC token exchange and downstream credential forwarding. I built a media-asset search platform from scratch that serves data from 4 source systems through GraphQL and Apple's federated supergraph. I also care about the standards that keep shared systems healthy: I added integration test suites and coverage gates, led a Spring Boot 4 upgrade across 3 services, and ran a three-phase search-index migration without disrupting search, using a written plan, runbook and parity checks.",
+    "I'm relocating to New York in March 2027 and would be glad to start remotely before then if that works for the team. I'd welcome the chance to talk."
+  ],
+  "closing": "Best regards,"
+}

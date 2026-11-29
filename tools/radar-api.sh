@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Calls the Job Radar app API with the Cloudflare Access service token.
+# Credentials live in ~/.config/job-radar/credentials (chmod 600), never in this folder:
+#   CF_ACCESS_CLIENT_ID=xxxx.access
+#   CF_ACCESS_CLIENT_SECRET=yyyy
+# Usage:
+#   tools/radar-api.sh GET  '/api/jobs?status=flagged&open=all&limit=50'
+#   tools/radar-api.sh GET  '/api/jobs/ashby:hex:9fdd...'
+#   tools/radar-api.sh PATCH '/api/jobs/ashby:hex:9fdd...' '{"status":"ready_to_submit","resume_file":"..."}'
+set -euo pipefail
+BASE="https://job-radar.ryanfoundoulis.workers.dev"
+# In a cloud routine the token comes from environment variables instead of the file.
+if [[ -z "${CF_ACCESS_CLIENT_ID:-}" || -z "${CF_ACCESS_CLIENT_SECRET:-}" ]]; then
+  CRED="${JOB_RADAR_CREDENTIALS:-$HOME/.config/job-radar/credentials}"
+  if [[ ! -r "$CRED" ]]; then
+    echo "radar-api: no CF_ACCESS_CLIENT_ID/SECRET env vars and no $CRED (see tools/radar-api.sh header)" >&2
+    exit 2
+  fi
+  CF_ACCESS_CLIENT_ID="$(grep -E '^CF_ACCESS_CLIENT_ID=' "$CRED" | head -1 | cut -d= -f2-)"
+  CF_ACCESS_CLIENT_SECRET="$(grep -E '^CF_ACCESS_CLIENT_SECRET=' "$CRED" | head -1 | cut -d= -f2-)"
+fi
+METHOD="${1:?method}"; PATH_Q="${2:?path}"; BODY="${3:-}"
+# Job ids contain ':' — encode them in /api/jobs/<id> paths.
+if [[ "$PATH_Q" == /api/jobs/* ]]; then
+  ID="${PATH_Q#/api/jobs/}"
+  PATH_Q="/api/jobs/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$ID")"
+fi
+args=(-sS --fail-with-body -X "$METHOD" "$BASE$PATH_Q"
+  -H "CF-Access-Client-Id: $CF_ACCESS_CLIENT_ID" -H "CF-Access-Client-Secret: $CF_ACCESS_CLIENT_SECRET"
+  -H "Accept: application/json")
+[[ -n "$BODY" ]] && args+=(-H "Content-Type: application/json" --data "$BODY")
+curl "${args[@]}"
+echo

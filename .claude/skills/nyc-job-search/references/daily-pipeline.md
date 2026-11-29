@@ -1,0 +1,110 @@
+# Daily pipeline (Phase 2: the Job Radar app finds, Claude prepares)
+
+All paths are relative to `/Users/ryanfoundoulis/Documents/Documents/Job Application`.
+Dates in file names are `YYYY-MM-DD` (local). `{Company}` in file names is the company
+name with spaces and punctuation replaced by `_` (e.g. `Cockroach_Labs`).
+
+## Who does what
+
+- **Job Radar app** (https://job-radar.ryanfoundoulis.workers.dev, code in
+  `../job-radar`, Cloudflare Workers): scans the 43 job boards every morning, scores
+  postings with rules, sends Ryan's phone notification, and is the **source of truth for
+  job status**. Ryan reviews matches there and taps **Prepare** (status `flagged`) or
+  **Skip**. Claude never scans boards or refreshes dashboards anymore.
+- **Claude (6 AM task):** prepares application packages only for `flagged` jobs, then
+  marks them `ready_to_submit` in the app.
+- **Claude (live session):** submits, with Ryan's yes for each application, and marks
+  them `applied` in the app.
+
+The old `tools/fetch-jobs.js` scan and the "NYC Job Radar" artifact dashboard are retired;
+don't run or refresh them.
+
+## Talking to the app
+
+`tools/radar-api.sh METHOD PATH [JSON]` (Cloudflare Access service token from
+`~/.config/job-radar/credentials`; never print or copy the credentials):
+- `GET '/api/jobs?status=flagged&open=all&limit=50'` → `{total, jobs:[...]}` sorted by score
+- `GET '/api/jobs/<id>'` → one job including `description` (plain text), `url`, `comp_text`,
+  `score`, `score_reasons`, `notes`
+- `PATCH '/api/jobs/<id>' '<json>'` → fields: `status` (`new flagged skipped ready_to_submit
+  applied recruiter_screen technical onsite offer rejected withdrawn ghosted`), `notes`,
+  `next_step`, `resume_file`, `cover_letter_file`, `applied_on` (YYYY-MM-DD),
+  `interview_at` (ISO date-time)
+- `GET /api/summary` → counts
+
+If the helper exits with code 2 (no credentials) or the app returns 401/403, stop and
+report "Job Radar API unreachable: <reason>" — don't fall back to scanning.
+
+## Stage 1 — Get the work
+
+`tools/radar-api.sh GET '/api/jobs?status=flagged&open=all&limit=50'`. If `total` is 0,
+write nothing, and finish with one line: "No flagged jobs — nothing to prepare." (This is
+the common case and should cost almost nothing.)
+
+**Cap: prepare at most 5 per run**, highest score first. Leave the rest flagged; they
+are picked up next run.
+
+## Stage 2 — Check each flagged job
+
+`GET /api/jobs/<id>`. Use its `description`; if it's empty or "(description
+unavailable)", read the posting at `url` (WebFetch / web-fetch agent; for Greenhouse also
+`https://boards-api.greenhouse.io/v1/boards/<slug>/jobs/<id>?questions=true`, which shows
+the form questions and whether a cover letter is accepted).
+
+Ryan already chose these jobs, so don't second-guess fit. Only skip on a hard blocker
+(posting closed, people-manager role, requires sponsorship-incompatible clearance): then
+`PATCH {"status":"skipped","notes":"Skipped by Claude: <reason>"}` and mention it in the summary.
+
+## Stage 3 — Prepare the package (per job)
+
+1. Folder `applications/<company>-<role-slug>/` with `posting.md` (URL, date, full
+   description) and a short `fit.md` (must-haves strong/partial/gap, pay vs. $200K,
+   remote-before-March, things to flag).
+2. **Tailored resume:** copy `tools/resume-data.json` into the folder and edit the copy:
+   summary echoing the posting's title and top 2–3 needs; reorder and reword Apple
+   bullets in the posting's own terms where true; Skills lines with the posting's named
+   technologies first; never add a technology Ryan hasn't used (check `profile.md`); keep
+   every number exact and "Apple (contract via Fincons Group)". Build:
+   `node tools/build-resume.js applications/<dir>/resume-data.json "Tailored Resumes/Ryan_Foundoulis_Resume_{Company}_{date}" pdf`
+   (`docx` if the form asks for Word). Must print 1 page; cut words if not.
+3. **Cover letter ("CV")** only if the form accepts one: `letter.json` (fields at the top
+   of `tools/build-cover-letter.js`; under 250 words, 3 short paragraphs, mention the March
+   2027 NYC move and remote-until-then where relevant) built to
+   `Tailored CVs/Ryan_Foundoulis_CV_{Company}_{date}`.
+4. **application.md:** every form question with the prepared answer. Standard answers:
+   name Ryan Foundoulis; location Los Angeles, CA (relocating to New York City March 2027,
+   can start remotely earlier); authorized to work in the US — yes; sponsorship — no;
+   pronouns he/him only where required; LinkedIn/GitHub from `tools/resume-data.json`;
+   SMS/WhatsApp consent — no. Salary expectation: "open / per posted range" unless Ryan
+   gave a number. EEO/demographic: leave blank. Flag anything you can't answer.
+5. **Update the app:** `PATCH {"status":"ready_to_submit","resume_file":"<file name>",
+   "cover_letter_file":"<file name or empty>","next_step":"Submit in a live session",
+   "notes":"<verdict + anything Ryan must answer before submitting>"}`.
+6. **Tracker:** add/update the row in `tracker.csv` and, if the Google Sheets connector
+   is available, the Google Sheet (id in `tools/config.json`), status `ready_to_submit`.
+
+## Stage 4 — Submit (only in a live session, never unattended)
+
+When Ryan asks to submit: list `ready_to_submit` jobs from the app, confirm which ones,
+then for each: open the form in Chrome (Claude in Chrome), fill it from `application.md`,
+upload the files, and click Submit only after Ryan's yes for **that** application (his
+message naming it counts). Stop for accounts, logins, CAPTCHAs and assessments. Afterwards:
+`PATCH {"status":"applied","applied_on":"<date>","next_step":"Follow up <date+14> if no reply"}`,
+save `confirmation.md` in the folder, and update `tracker.csv` and the Google Sheet.
+
+## Stage 5 — Summary
+
+Finish the run with 2–4 lines: how many flagged, which were prepared (company — role —
+files), anything Ryan must answer before submitting, anything skipped and why.
+
+## Recording news
+
+When Ryan reports news ("recruiter call with Ramp Tuesday 2pm", "Affirm rejected"),
+PATCH the job in the app (`status`, `interview_at`, `next_step`, `notes`) and mirror it in
+`tracker.csv` and the Google Sheet.
+
+## Tracker columns (tracker.csv and the Google Sheet)
+
+`date_found, company, role, link, location, salary_range, fit_verdict, status,
+date_applied, resume_file, cover_letter_file, other_submitted, referral,
+interview_stage, interview_datetime, interviewer, next_step, last_update, notes`

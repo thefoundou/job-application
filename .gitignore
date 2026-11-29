@@ -1,0 +1,9 @@
+.DS_Store
+tools/node_modules/
+# Retired: the Job Radar app scans and serves the dashboard now
+tools/seen-jobs.json
+tools/radar/
+applications/_inbox/new-jobs-*.json
+# Never commit credentials
+.env
+*.credentials

@@ -1,0 +1,12 @@
+{
+  "date": "November 28, 2026",
+  "company": "Hex",
+  "role": "Software Engineer, Backend (Product)",
+  "greeting": "Dear Hex team,",
+  "paragraphs": [
+    "Hex's push to let its agent work across APIs, MCP and the command line is close to what I've been building. I'd like to bring that to a product people use to understand their data.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and still write production code. I architected an org-wide MCP server with simple application onboarding and user- and group-level tool access control, secured with OIDC token exchange and downstream credential forwarding. I built a media-asset search platform from scratch that combines data from 4 source systems and serves it through GraphQL, a federated supergraph and AI agent tooling, with an event-driven index refresh (transactional outbox → Kafka) that replaced full reindexing with per-asset updates. Your next-generation access-control work, with RBAC, approval flows and tiered admin roles, is the kind of policy-enforcement problem I enjoy.",
+    "I'm moving to New York in March 2027, and Hex being remote-friendly means I could start before then. I'd be glad to talk."
+  ],
+  "closing": "Best regards,"
+}
