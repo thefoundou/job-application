@@ -7,6 +7,8 @@
 #   tools/radar-api.sh GET  '/api/jobs?status=flagged&open=all&limit=50'
 #   tools/radar-api.sh GET  '/api/jobs/ashby:hex:9fdd...'
 #   tools/radar-api.sh PATCH '/api/jobs/ashby:hex:9fdd...' '{"status":"ready_to_submit","resume_file":"..."}'
+#   tools/radar-api.sh GET  '/api/companies/Cockroach Labs'
+#   tools/radar-api.sh PATCH '/api/companies/Hex' '{"office_address":"...","contacts":[...]}'
 set -euo pipefail
 BASE="https://job-radar.ryanfoundoulis.workers.dev"
 # In a cloud routine the token comes from environment variables instead of the file.
@@ -24,6 +26,11 @@ METHOD="${1:?method}"; PATH_Q="${2:?path}"; BODY="${3:-}"
 if [[ "$PATH_Q" == /api/jobs/* ]]; then
   ID="${PATH_Q#/api/jobs/}"
   PATH_Q="/api/jobs/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$ID")"
+fi
+# Company names contain spaces — encode them in /api/companies/<name> paths.
+if [[ "$PATH_Q" == /api/companies/* ]]; then
+  NAME="${PATH_Q#/api/companies/}"
+  PATH_Q="/api/companies/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$NAME")"
 fi
 args=(-sS --fail-with-body -X "$METHOD" "$BASE$PATH_Q"
   -H "CF-Access-Client-Id: $CF_ACCESS_CLIENT_ID" -H "CF-Access-Client-Secret: $CF_ACCESS_CLIENT_SECRET"

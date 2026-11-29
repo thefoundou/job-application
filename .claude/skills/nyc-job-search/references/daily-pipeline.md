@@ -42,6 +42,13 @@ now** button or its daily 6 AM schedule; it commits and pushes everything it mak
   `next_step`, `resume_file`, `cover_letter_file`, `applied_on` (YYYY-MM-DD),
   `interview_at` (ISO date-time)
 - `GET /api/summary` → counts
+- `GET '/api/companies/<Company>'` → `linkedin_url`, `office_address`, `office_note`, `contacts`,
+  `contacts_updated_at`, `pin` (`precise: false` means no office address on file)
+- `PATCH '/api/companies/<Company>' '<json>'` → fields: `linkedin_url`
+  (`https://www.linkedin.com/company/<slug>/`), `website`, `office_address` (the NYC office,
+  geocoded by the app), `office_note` (source / caveats, ≤300 chars), `contacts` (replaces
+  the list; up to 10 of `{name, title, url, location?, note?}`, `url` must be a
+  `https://www.linkedin.com/in/...` profile). `<Company>` is the job's `company` exactly.
 
 If the helper exits with code 2 (no credentials) or the app returns 401/403, stop and
 report "Job Radar API unreachable: <reason>" — don't fall back to scanning.
@@ -104,7 +111,20 @@ then submit yourself"}`.
 5. **Update the app:** `PATCH {"status":"ready_to_submit","resume_file":"<file name>",
    "cover_letter_file":"<file name or empty>","next_step":"Submit in a live session",
    "notes":"<verdict + anything Ryan must answer before submitting>"}`.
-6. **Tracker:** add/update the row in `tracker.csv` and, if the Google Sheets connector
+6. **Company profile** (once per company, skip if already filled): `GET
+   '/api/companies/<Company>'`. If `linkedin_url` is null, find the company's LinkedIn page
+   (web search `site:linkedin.com/company <Company>`) and confirm it's the right company.
+   If `pin.precise` is false, find the **NYC** office street address (company site,
+   careers/contact page, or recent commercial lease reports; prefer the newest) and put
+   the source in `office_note`. If `contacts` is empty or `contacts_updated_at` is over 60
+   days old, find **3–5 people** via web search (e.g. `site:linkedin.com/in "<Company>"
+   "staff engineer" New York`): only people whose public headline or snippet says they
+   **currently** work at the company as a Senior, Staff, Principal or Lead engineer, or an
+   engineering manager — prefer NYC and the posting's team or stack. Skip anyone whose
+   snippet shows a different current employer, and don't open or scrape LinkedIn pages
+   themselves. Use `note` for why they're relevant (e.g. "Payments team, NYC"). PATCH what
+   you found; never invent a URL. Don't message anyone — Ryan reaches out himself.
+7. **Tracker:** add/update the row in `tracker.csv` and, if the Google Sheets connector
    is available, the Google Sheet (id in `tools/config.json`), status `ready_to_submit`.
 
 ## Stage 4 — Submit (only in a live session, never unattended)
