@@ -36,7 +36,9 @@ or syncing the tracker.
 - **Apple framing:** the user has worked full-time on Apple's team since Dec 2023
   (about 3 years) as a contractor employed by Fincons Group (formerly PDG
   Consulting). Lead with Apple and the 3 years, and keep the employer of record
-  visible, e.g. "Lead Software Engineer, Apple (contract via Fincons Group)".
+  visible: on the resume, the company line is "Apple (contract via Fincons Group)" with
+  "Lead Software Engineer" and "Software Engineer" as separate dated lines under it
+  (`positions` in resume-data.json).
   Background checks verify the employer of record, so never present the user as a
   direct Apple employee. In interviews and outreach: "I've spent the last three
   years on Apple's Media & Entertainment Services engineering team, working through
@@ -120,6 +122,9 @@ When the user pastes a posting or link:
 3. Add a row to `tracker.csv` with status `considering`.
 
 ### 2. Tailor the resume
+
+Read [references/ai-screener-best-practices.md](references/ai-screener-best-practices.md)
+first and run its pre-submit checklist on every tailored resume.
 
 - The master resume is generated from `tools/resume-data.json`
   (`cd tools && node build-resume.js resume-data.json ../Resume both`). To tailor,

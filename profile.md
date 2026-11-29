@@ -24,7 +24,7 @@ Location: relocating to New York City, planned March 2027 (resume line: "New Yor
 ### Lead Software Engineer — Apple (via Fincons Group), Media & Entertainment Services Engineering — Dec 2023 – Present, Culver City, CA
 Full-time, dedicated to Apple for ~3 years as a contracted engineer. Employer of record: PDG Consulting, which Fincons Group acquired. Before Apple, PDG contracted the user to DIRECTV (Jun 2022 – Dec 2023).
 Titles at Apple: Software Engineer (Dec 2023 – Jan 2025) → Lead Software Engineer (Jan 2025 – present).
-Resume header to use: "Lead Software Engineer, Apple (contract via Fincons Group) | Dec 2023 – Present"
+Resume header to use (ATS-friendly, Nov 2026): company line "Apple (contract via Fincons Group), Culver City, CA | Dec 2023 – Present", then separate dated title lines "Lead Software Engineer | Jan 2025 – Present" and "Software Engineer | Dec 2023 – Jan 2025" (builder `positions` field).
 TODO: LinkedIn shows Fincons ending Jul 2025 and the headline still says Fincons; align LinkedIn with the above.
 
 - Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.
@@ -40,7 +40,8 @@ TODO: LinkedIn shows Fincons ending Jul 2025 and the headline still says Fincons
 
 ### Associate Software Engineer — DIRECTV (contract via PDG Consulting, now Fincons Group) (Jun 2022 – Dec 2023), Los Angeles
 Contracted full-time to DIRECTV, then moved to the Apple placement in Dec 2023. (LinkedIn skills tagged: Jenkins, Linux.)
-- TODO: 1–2 things you built or did at DIRECTV
+- Worked on Apache Spark (Scala) applications that ran daily to generate predicted TV ad engagement and viewership numbers for upcoming ad campaigns, and in turn revenue projections (Ryan, Nov 2026).
+- Worked to integrate Dynamic Ad Insertion (DAI) technology into DIRECTV streaming channels (Ryan, Nov 2026).
 
 ### Software Integration Engineer (Intern) — ASML (May 2021 – Sep 2021), San Diego County, CA
 - Backend development and software integration on the team delivering software packages to customer machines.
