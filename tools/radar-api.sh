@@ -9,6 +9,8 @@
 #   tools/radar-api.sh PATCH '/api/jobs/ashby:hex:9fdd...' '{"status":"ready_to_submit","resume_file":"..."}'
 #   tools/radar-api.sh GET  '/api/companies/Cockroach Labs'
 #   tools/radar-api.sh PATCH '/api/companies/Hex' '{"office_address":"...","contacts":[...]}'
+#   tools/radar-api.sh GET  '/api/prep/queue?limit=5'     (flagged jobs + form checks + company info, one call)
+#   tools/radar-api.sh POST '/api/jobs/gh:affirm:123/form' (recheck the application form)
 #   tools/radar-api.sh GET  '/api/study/due?limit=2'
 #   tools/radar-api.sh PUT  '/api/study/Cockroach Labs' "$(cat interview-prep/cockroach-labs/study.json)"
 set -euo pipefail
@@ -26,8 +28,9 @@ fi
 METHOD="${1:?method}"; PATH_Q="${2:?path}"; BODY="${3:-}"
 # Job ids contain ':' — encode them in /api/jobs/<id> paths.
 if [[ "$PATH_Q" == /api/jobs/* ]]; then
-  ID="${PATH_Q#/api/jobs/}"
-  PATH_Q="/api/jobs/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$ID")"
+  ID="${PATH_Q#/api/jobs/}"; SUFFIX=""
+  [[ "$ID" == */form ]] && { ID="${ID%/form}"; SUFFIX="/form"; }
+  PATH_Q="/api/jobs/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$ID")$SUFFIX"
 fi
 # Company names contain spaces — encode them in /api/companies/<name> paths.
 if [[ "$PATH_Q" == /api/companies/* ]]; then

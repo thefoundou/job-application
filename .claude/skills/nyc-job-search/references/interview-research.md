@@ -5,8 +5,8 @@ interview questions people have reported, then build a study plan for his time. 
 research pass and one plan per **company**; it covers every role he applied to there.
 The Job Radar app's **Study** tab shows the result and keeps his check-offs.
 
-The finished example to match: `interview-prep/hex/study.json` (and the longer write-up in
-`interview-prep/hex/intel.md` and `plan.md`).
+The JSON shape in Step 4 is all you need. `interview-prep/hex/study.json` is a finished
+example; open it only if a PUT keeps failing validation.
 
 ## When it runs
 
@@ -30,9 +30,12 @@ For each company, read every job's posting (`GET /api/jobs/<id>`, or
 `applications/<dir>/posting.md` and `fit.md` if the folder exists). The posting's team,
 stack and listed projects decide which design prompts and depth topics go in the plan.
 
-## Step 2 — Research (about 15–25 tool calls per company)
+## Step 2 — Research (budget: about 10–12 tool calls per company)
 
-Search, then read the pages that look first-hand. Sources, best first:
+Search, then read only the 3–5 pages that look most first-hand. Stop once the loop format
+and a handful of reported questions are clear; more sources rarely change the plan.
+Prefer web-search snippets over fetching a page when the snippet already says enough.
+Sources, best first:
 
 | Source | How | Notes |
 |---|---|---|

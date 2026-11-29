@@ -7,3 +7,4 @@ applications/_inbox/new-jobs-*.json
 # Never commit credentials
 .env
 *.credentials
+archive/retired-tools/seen-jobs.json

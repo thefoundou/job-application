@@ -19,12 +19,14 @@ const R = JSON.parse(fs.readFileSync(path.join(__dirname, 'resume-data.json'), '
 function findChrome() {
   const { execSync } = require('child_process');
   const fsx = require('fs');
-  const candidates = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'];
+  // tools/cloud-setup.sh records the headless Chrome it installs in /tmp/chrome/.chrome-path.
+  const recorded = fsx.existsSync('/tmp/chrome/.chrome-path') ? fsx.readFileSync('/tmp/chrome/.chrome-path', 'utf8').trim() : '';
+  const candidates = [process.env.CHROME, recorded, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'];
   for (const c of candidates) if (c && fsx.existsSync(c)) return c;
   for (const name of ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser']) {
     try { return execSync(`command -v ${name}`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch {}
   }
-  throw new Error('No Chrome/Chromium found. Set CHROME, or install one (e.g. `npx -y @puppeteer/browsers install chrome-headless-shell@stable`).');
+  throw new Error('No Chrome/Chromium found. Set CHROME, or install one (e.g. `npx -y @puppeteer/browsers install chrome-headless-shell@stable`), or run `bash tools/cloud-setup.sh`.');
 }
 const CHROME = findChrome();
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

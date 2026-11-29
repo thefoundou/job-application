@@ -36,8 +36,8 @@ Claude only reads what the rules left **pending**. Don't re-read or second-guess
    `"job_id":"<id>"` if you matched it, and `"kind":"<kind>"` if the rules guessed wrong
    (`rejection | received | interview | assessment | offer | next_steps | verification | junk | other`).
    An email that isn't about an application: `{"review":"done","kind":"other","review_note":"not job-related"}`.
-5. Update `tracker.csv` (and the Google Sheet) per [daily-pipeline.md](daily-pipeline.md#tracker)
-   for any status change, then commit and push.
+5. If any status changed, run `node tools/export-tracker.js` (rebuilds `tracker.csv` from the app),
+   then commit and push.
 
 ## Limits (for now)
 
