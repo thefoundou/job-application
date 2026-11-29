@@ -75,7 +75,7 @@ Other: Mathematica, Jupyter
 - **AWS:** comfortable; 5 years total, 2–3 of them dedicated and the rest more ancillary.
 - **Terraform:** some experience, used for deployments / CI/CD on some projects at Apple.
 - Where: Kubernetes at Apple for all three years, plus some at DIRECTV. AWS at both DIRECTV and Apple.
-- TODO: which employer/project the PostgreSQL work was on (needed before writing it as a resume bullet).
+- PostgreSQL where: at DIRECTV for portions of the ad campaign prediction project; at Apple in pretty much every project Ryan has been heavily involved in (10–12 over the 3 years).
 
 ## Projects / open source
 

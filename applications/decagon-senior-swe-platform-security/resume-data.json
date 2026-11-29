@@ -56,7 +56,7 @@
           "detail": "(contract via PDG Consulting, now Fincons Group)",
           "dates": "Jun 2022 – Dec 2023",
           "bullets": [
-            "Developed daily Apache Spark (Scala) jobs forecasting viewership, engagement and revenue for ad campaigns.",
+            "Built daily Spark (Scala) jobs with PostgreSQL forecasting ad viewership, engagement and revenue.",
             "Integrated dynamic ad insertion (DAI) into DIRECTV streaming channels."
           ]
         },
