@@ -1,0 +1,12 @@
+{
+ "date": "November 29, 2026",
+ "company": "Gemini",
+ "role": "Senior Platform Engineer",
+ "greeting": "Dear Gemini Platform team,",
+ "paragraphs": [
+  "Your description of the Platform team, treating internal platforms as production software with users, SLOs and roadmaps rather than collections of configuration, is how I like to work, and paved paths that make the reliable choice the easy choice are what I've been building.",
+  "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and still write production code. I own Kubernetes deployments and the full CI/CD process for our applications, work on AWS, use Terraform for deployments on some projects, and started a personnel-credentialing service and took it to production with Kubernetes manifests and CI/CD. I stood up an org-wide MCP server with simple application onboarding and user-level permissions, secured with OIDC token exchange, and led a three-phase search index migration with no disruption, backed by a written plan, runbook and parity checks.",
+  "I'm moving to New York in March 2027, and since the role is open to remote work in the US I could start before then. I'd be glad to talk."
+ ],
+ "closing": "Best regards,"
+}
