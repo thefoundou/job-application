@@ -111,11 +111,11 @@
     },
     {
       "label": "Backend & data",
-      "value": "Spring Boot, GraphQL (federation), OpenSearch, Kafka, Spark, ETL pipelines, REST APIs"
+      "value": "Spring Boot, GraphQL (federation), PostgreSQL (Flyway), OpenSearch, Kafka, Spark, ETL pipelines, REST APIs"
     },
     {
       "label": "Infrastructure",
-      "value": "Kubernetes, CI/CD, Jenkins, Linux, Cloudflare Workers"
+      "value": "Kubernetes, AWS, Terraform, CI/CD, Jenkins, Linux, Cloudflare Workers"
     },
     {
       "label": "AI & auth",

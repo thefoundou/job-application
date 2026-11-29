@@ -63,11 +63,18 @@ TODO: honors, relevant coursework (CS32 — OOP / data structures in C++)
 ## Skills
 Languages: Java, TypeScript, JavaScript, SQL, Python (all used at Apple); C++ (coursework/projects)
 Backend / data: Spring Boot, GraphQL (federation), OpenSearch, Kafka, ETL, transactional outbox
-Infra: Kubernetes, CI/CD
+Infra: Kubernetes, CI/CD, AWS, Terraform
+Databases: PostgreSQL, Flyway
 Auth / AI: OIDC token exchange, MCP servers, AI agent tooling
 Frontend / edge: TypeScript, Vite, Cloudflare Workers + Durable Objects, WebSockets
 Other: Mathematica, Jupyter
-TODO: databases and cloud platforms used, if any beyond the above
+
+### Depth (Ryan, Nov 29 2026)
+- **Kubernetes:** extremely proficient; 3–4 years of full application ownership, including the entire CI/CD process and pod and context management.
+- **PostgreSQL:** extremely proficient; 5 years: SQL, full database management, schema migrations (Flyway) and maintenance.
+- **AWS:** comfortable; 5 years total, 2–3 of them dedicated and the rest more ancillary.
+- **Terraform:** some experience, used for deployments / CI/CD on some projects at Apple.
+- TODO: which employers/projects the AWS and Postgres work was on (needed before writing it as a resume bullet).
 
 ## Projects / open source
 

@@ -24,5 +24,4 @@ Form checked 2026-11-29: no writing prompts, no no-AI language, no assessment.
 | EEO / demographic | leave for Ryan |
 
 ## Before submitting
-- Staff level is a reach (AWS / Terraform / Postgres-at-scale gaps — see fit.md).
-- Third Hex application (Backend Product applied 2026-11-28; Developer Velocity prepared today). Decide how many to submit.
+- Ryan confirmed 2026-11-29: submit (with Developer Velocity). Staff level is still a reach on years; resume now shows Kubernetes, AWS, Terraform and PostgreSQL.

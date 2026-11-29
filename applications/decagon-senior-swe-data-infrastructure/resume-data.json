@@ -20,7 +20,7 @@
       "url": "https://github.com/thefoundou"
     }
   ],
-  "summary": "Software engineer and tech lead with 3 years on Apple’s Media & Entertainment Services engineering team, leading a 10-person team across 3 projects. Builds data pipelines and event-driven systems: ETL and Kafka streaming, and daily Apache Spark batch jobs. US work authorized.",
+  "summary": "Software engineer and tech lead with 3 years on Apple’s Media & Entertainment Services engineering team, leading a 10-person team across 3 projects. Builds data pipelines and event-driven systems: ETL, Kafka streaming, Spark batch jobs and PostgreSQL. US work authorized.",
   "sections": [
     {
       "title": "Experience",
@@ -107,7 +107,7 @@
   "skills": [
     {
       "label": "Backend & data",
-      "value": "Kafka, Spark, ETL pipelines, OpenSearch, Spring Boot, GraphQL (federation), REST APIs"
+      "value": "Kafka, Spark, ETL pipelines, PostgreSQL (Flyway), OpenSearch, Spring Boot"
     },
     {
       "label": "Languages",
@@ -115,7 +115,7 @@
     },
     {
       "label": "Infrastructure",
-      "value": "Kubernetes, CI/CD, Jenkins, Linux, Cloudflare Workers"
+      "value": "Kubernetes, AWS, Terraform, CI/CD, Jenkins, Linux"
     },
     {
       "label": "AI & auth",

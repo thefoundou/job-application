@@ -1,4 +1,12 @@
-{"date":"November 29, 2026","company":"Hex","role":"Staff Software Engineer, Infrastructure","greeting":"Dear Hex team,","paragraphs":[
-"The stack-lifecycle and CI/CD projects you describe, taking manual work that runs through one team and making it repeatable, are the kind of long-standing problem I like to plan out and ship.",
-"For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and still write production code. I started a personnel-credentialing service and took it to production, including monorepo integration, Kubernetes manifests and CI/CD. I led a three-phase migration of our search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks. I also stood up an org-wide MCP server secured with OIDC token exchange and downstream credential forwarding.",
-"To be direct: my infrastructure depth is in Kubernetes and CI/CD rather than AWS (EKS, RDS, VPC), Terraform or Postgres at scale, which I would be ramping on. I'm moving to New York in March 2027, and Hex being remote-friendly means I could start before then. I'd be glad to talk."],"closing":"Best regards,"}
+{
+ "date": "November 29, 2026",
+ "company": "Hex",
+ "role": "Staff Software Engineer, Infrastructure",
+ "greeting": "Dear Hex team,",
+ "paragraphs": [
+  "The stack-lifecycle and CI/CD projects you describe, taking manual work that runs through one team and making it repeatable, are the kind of long-standing problem I like to plan out and ship.",
+  "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and still write production code. I own Kubernetes deployments and the full CI/CD process for our applications, including pod and context management, and use Terraform for deployments on some projects. I started a personnel-credentialing service and took it to production, including monorepo integration, Kubernetes manifests and CI/CD. I led a three-phase migration of our search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks. I also stood up an org-wide MCP server secured with OIDC token exchange and downstream credential forwarding.",
+  "I'm also extremely proficient in PostgreSQL, with 5 years of SQL, database management and Flyway schema migrations, and comfortable on AWS. I'm moving to New York in March 2027, and Hex being remote-friendly means I could start before then. I'd be glad to talk."
+ ],
+ "closing": "Best regards,"
+}
