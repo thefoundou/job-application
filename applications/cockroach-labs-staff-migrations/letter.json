@@ -1,0 +1,12 @@
+{
+  "date": "November 29, 2026",
+  "company": "Cockroach Labs",
+  "role": "Member of Technical Staff (Migrations)",
+  "greeting": "Dear Cockroach Labs hiring team,",
+  "paragraphs": [
+    "The Migrations team’s pairing of MOLT tooling with an AI-guided Migration Assistant is the part of this role that stands out to me. Moving a live database safely is a correctness problem first, and the posting’s focus on data security and migration correctness is the right way to approach applying AI.",
+    "I’m a tech lead on Apple’s Media & Entertainment Services engineering team (contract via Fincons Group), leading 10 engineers across 3 projects. I led a three-phase migration of a production search index with no disruption to search, backed by a runbook and parity checks. I also built the ETL pipeline and transactional-outbox-to-Kafka refresh that backfilled about 2.5M rows, and I own PostgreSQL schema migrations in most of my projects. On the AI side, I architected an org-wide MCP server with user-level permission control and OIDC token exchange.",
+    "I work mainly in Java and Python and would pick up Go on the job. I’m relocating to New York in March 2027 and can start remotely before then if that works for the team. I’d welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}
