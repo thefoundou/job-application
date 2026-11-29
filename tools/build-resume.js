@@ -22,9 +22,10 @@ const R = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 function findChrome() {
   const { execSync } = require('child_process');
   const fsx = require('fs');
-  // tools/cloud-setup.sh records the headless Chrome it installs in /tmp/chrome/.chrome-path.
-  const recorded = fsx.existsSync('/tmp/chrome/.chrome-path') ? fsx.readFileSync('/tmp/chrome/.chrome-path', 'utf8').trim() : '';
-  const candidates = [process.env.CHROME, recorded, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'];
+  // tools/cloud-setup.sh records the headless Chrome it installs in /tmp/chrome/ and ~/.cache/job-radar-chrome/.
+  const recorded = ['/tmp/chrome/.chrome-path', require('path').join(require('os').homedir(), '.cache/job-radar-chrome/.chrome-path')]
+    .filter((f) => fsx.existsSync(f)).map((f) => fsx.readFileSync(f, 'utf8').trim());
+  const candidates = [process.env.CHROME, ...recorded, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'];
   for (const c of candidates) if (c && fsx.existsSync(c)) return c;
   for (const name of ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser']) {
     try { return execSync(`command -v ${name}`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); } catch {}
