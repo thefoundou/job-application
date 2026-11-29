@@ -11,9 +11,12 @@ The finished example to match: `interview-prep/hex/study.json` (and the longer w
 ## When it runs
 
 - **Trigger:** a company becomes due when one of its jobs reaches the app's trigger status.
-  Today that's `applied` (setting `STUDY_TRIGGER` in the app's `wrangler.jsonc`; `interview`
-  waits for a recruiter screen or later). Research is redone after 60 days, or when Ryan
-  taps **Refresh research** / **Research now** in the Study tab.
+  Today that's `interview` (`STUDY_TRIGGER` in the app's `wrangler.jsonc`, set 2026-11-28 to
+  save budget): a job at Recruiter screen, Technical or Onsite. The app's mail rules move a
+  job there when an interview-invite or assessment email arrives; Ryan or a live session can
+  also set it. `applied` would start research on every application. Research is redone
+  after 60 days, or when Ryan taps **Refresh research** / **Research now** in the Study tab
+  (which works at any status).
 - **Who:** the cloud routine "Job Radar prep", every run, after any flagged jobs are
   prepared. **At most 2 companies per run.** A live session can also do it when asked.
 
