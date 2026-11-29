@@ -1,0 +1,124 @@
+{
+  "name": "Ryan Foundoulis",
+  "contact": [
+    {
+      "text": "New York, NY (relocating March 2027)"
+    },
+    {
+      "text": "(949) 939-0855"
+    },
+    {
+      "text": "rfoundoulis@gmail.com",
+      "url": "mailto:rfoundoulis@gmail.com"
+    },
+    {
+      "text": "linkedin.com/in/ryan-foundoulis",
+      "url": "https://www.linkedin.com/in/ryan-foundoulis/"
+    },
+    {
+      "text": "github.com/thefoundou",
+      "url": "https://github.com/thefoundou"
+    }
+  ],
+  "summary": "Lead software engineer and tech lead with 3 years on Apple’s Media & Entertainment Services engineering team, leading a 10-person team across 3 projects. AI-native daily: built AI coding agents, skills and workflows across development and CI/CD. US work authorized; relocating to NYC March 2027.",
+  "sections": [
+    {
+      "title": "Experience",
+      "entries": [
+        {
+          "title": "Apple",
+          "detail": "(contract via Fincons Group), Culver City, CA",
+          "dates": "Dec 2023 – Present",
+          "positions": [
+            {
+              "title": "Lead Software Engineer",
+              "dates": "Jan 2025 – Present"
+            },
+            {
+              "title": "Software Engineer",
+              "dates": "Dec 2023 – Jan 2025"
+            }
+          ],
+          "bullets": [
+            "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD.",
+            "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
+            "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
+            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation.",
+            "Started a personnel-credentialing service and took it to production (monorepo, Kubernetes, CI/CD).",
+            "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
+            "Led a three-phase migration of the search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks.",
+            "Built and lead a media-asset inventory search platform from scratch, unifying data from 4 source systems and serving it through GraphQL, Apple’s federated GraphQL supergraph and AI agent tooling.",
+            "Designed the GraphQL/OpenSearch search service (Java, Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping."
+          ]
+        },
+        {
+          "title": "Associate Software Engineer, DIRECTV",
+          "detail": "(contract via PDG Consulting, now Fincons Group)",
+          "dates": "Jun 2022 – Dec 2023",
+          "bullets": [
+            "Built daily Spark (Scala) jobs with PostgreSQL forecasting ad viewership, engagement and revenue.",
+            "Integrated dynamic ad insertion (DAI) into DIRECTV streaming channels."
+          ]
+        },
+        {
+          "title": "Software Integration Engineer Intern, ASML",
+          "detail": "San Diego, CA",
+          "dates": "May 2021 – Sep 2021",
+          "bullets": [
+            "Built Python automation and API integrations for data retrieval and updates on the team delivering software packages to customer machines, with unit tests, in an Agile team."
+          ]
+        },
+        {
+          "title": "Bioinformatics Analyst, UCLA",
+          "detail": "Los Angeles, CA",
+          "dates": "Nov 2020 – May 2021",
+          "bullets": [
+            "Machine learning research: built NLP language models to predict psychiatric diagnoses and cross-compared their predictions with patients’ genetic sequence data."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "title": "Horse Race",
+          "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
+          "dates": "github.com/thefoundou/horse_racing",
+          "bullets": [
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "title": "University of California, Los Angeles",
+          "dates": "Jun 2022",
+          "subline": "B.S. Physics, Minor in Bioinformatics · GPA 3.77",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "value": "Python, TypeScript, Java, JavaScript, SQL, Scala"
+    },
+    {
+      "label": "Backend & data",
+      "value": "Spring Boot, Kafka, PostgreSQL (Flyway), GraphQL (federation), OpenSearch, ETL pipelines"
+    },
+    {
+      "label": "Infrastructure",
+      "value": "AWS, Kubernetes, CI/CD, Terraform, Jenkins, Linux"
+    },
+    {
+      "label": "AI & auth",
+      "value": "AI coding agents, agent skills and workflows, Model Context Protocol (MCP) servers, OpenID Connect (OIDC) token exchange"
+    }
+  ]
+}
