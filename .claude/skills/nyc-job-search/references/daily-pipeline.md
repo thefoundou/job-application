@@ -1,7 +1,8 @@
 # Daily pipeline (Phase 2: the Job Radar app finds, Claude prepares)
 
-All paths are relative to `/Users/ryanfoundoulis/Documents/Documents/Job Application`.
-Dates in file names are `YYYY-MM-DD` (local). `{Company}` in file names is the company
+All paths are relative to the root of the private repo **thefoundou/job-application**
+(locally `/Users/ryanfoundoulis/Documents/Documents/Job Application`; in a cloud routine,
+the checkout). Dates in file names are `YYYY-MM-DD` (local). `{Company}` in file names is the company
 name with spaces and punctuation replaced by `_` (e.g. `Cockroach_Labs`).
 
 ## Who does what
@@ -11,18 +12,28 @@ name with spaces and punctuation replaced by `_` (e.g. `Cockroach_Labs`).
   postings with rules, sends Ryan's phone notification, and is the **source of truth for
   job status**. Ryan reviews matches there and taps **Prepare** (status `flagged`) or
   **Skip**. Claude never scans boards or refreshes dashboards anymore.
-- **Claude (6 AM task):** prepares application packages only for `flagged` jobs, then
-  marks them `ready_to_submit` in the app.
+- **Claude (cloud routine "Job Radar prep"):** runs when Ryan taps **Prepare now** in the
+  app and every day at 6 AM; prepares packages only for `flagged` jobs, marks them
+  `ready_to_submit` in the app, and pushes the files to the repo.
 - **Claude (live session):** submits, with Ryan's yes for each application, and marks
   them `applied` in the app.
 
 The old `tools/fetch-jobs.js` scan and the "NYC Job Radar" artifact dashboard are retired;
 don't run or refresh them.
 
+## Keeping the repo in sync
+
+Prep runs in a Claude cloud routine ("Job Radar prep"), started by the app's **Prepare
+now** button or its daily 6 AM schedule; it commits and pushes everything it makes.
+- Any session, local or cloud, starts with `git pull --rebase` and ends by committing
+  and pushing its changes (`git add -A && git commit -m "<what>" && git push`).
+- Locally, pull before submitting so the tailored files are on the Mac.
+
 ## Talking to the app
 
-`tools/radar-api.sh METHOD PATH [JSON]` (Cloudflare Access service token from
-`~/.config/job-radar/credentials`; never print or copy the credentials):
+`tools/radar-api.sh METHOD PATH [JSON]` (Cloudflare Access service token from the
+`CF_ACCESS_CLIENT_ID` / `CF_ACCESS_CLIENT_SECRET` environment variables in the cloud, or
+`~/.config/job-radar/credentials` on the Mac; never print or copy the credentials):
 - `GET '/api/jobs?status=flagged&open=all&limit=50'` → `{total, jobs:[...]}` sorted by score
 - `GET '/api/jobs/<id>'` → one job including `description` (plain text), `url`, `comp_text`,
   `score`, `score_reasons`, `notes`
@@ -66,7 +77,11 @@ Ryan already chose these jobs, so don't second-guess fit. Only skip on a hard bl
    technologies first; never add a technology Ryan hasn't used (check `profile.md`); keep
    every number exact and "Apple (contract via Fincons Group)". Build:
    `node tools/build-resume.js applications/<dir>/resume-data.json "Tailored Resumes/Ryan_Foundoulis_Resume_{Company}_{date}" pdf`
-   (`docx` if the form asks for Word). Must print 1 page; cut words if not.
+   (`docx` if the form asks for Word). Must print 1 page; cut words if not. The builders
+   need Chrome/Chromium: in the cloud, if none is installed, run
+   `npx -y @puppeteer/browsers install chrome-headless-shell@stable --path /tmp/chrome`
+   and set `CHROME` to the `chrome-headless-shell` binary it prints. Run `npm ci` in
+   `tools/` first if `tools/node_modules` is missing.
 3. **Cover letter ("CV")** only if the form accepts one: `letter.json` (fields at the top
    of `tools/build-cover-letter.js`; under 250 words, 3 short paragraphs, mention the March
    2027 NYC move and remote-until-then where relevant) built to
