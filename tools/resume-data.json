@@ -26,19 +26,28 @@
       "title": "Experience",
       "entries": [
         {
-          "title": "Lead Software Engineer, Apple",
-          "detail": "(contract via Fincons Group)",
+          "title": "Apple",
+          "detail": "(contract via Fincons Group), Culver City, CA",
           "dates": "Dec 2023 – Present",
-          "subline": "Media & Entertainment Services Engineering, Culver City, CA · Software Engineer Dec 2023 – Jan 2025; Lead since Jan 2025",
+          "positions": [
+            {
+              "title": "Lead Software Engineer",
+              "dates": "Jan 2025 – Present"
+            },
+            {
+              "title": "Software Engineer",
+              "dates": "Dec 2023 – Jan 2025"
+            }
+          ],
           "bullets": [
             "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
             "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
             "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD.",
             "Built and lead a media-asset inventory search platform from scratch, unifying data from 4 source systems and serving it through GraphQL, Apple’s federated GraphQL supergraph and AI agent tooling.",
             "Designed the GraphQL/OpenSearch search service (Java, Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping.",
-            "Built the ETL pipeline and event-driven index refresh (transactional outbox → Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
+            "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
             "Led a three-phase migration of the search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks.",
-            "Started a personnel-credentialing service and took it to production: monorepo integration, Kubernetes manifests and CI/CD.",
+            "Started a personnel-credentialing service and took it to production (monorepo, Kubernetes, CI/CD).",
             "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation."
           ]
         },
@@ -46,7 +55,10 @@
           "title": "Associate Software Engineer, DIRECTV",
           "detail": "(contract via PDG Consulting, now Fincons Group)",
           "dates": "Jun 2022 – Dec 2023",
-          "bullets": []
+          "bullets": [
+            "Developed daily Apache Spark (Scala) jobs forecasting viewership, engagement and revenue for ad campaigns.",
+            "Integrated dynamic ad insertion (DAI) into DIRECTV streaming channels."
+          ]
         },
         {
           "title": "Software Integration Engineer Intern, ASML",
@@ -71,11 +83,11 @@
       "entries": [
         {
           "title": "Horse Race",
-          "detail": "— real-time multiplayer web game (TypeScript, Cloudflare Workers, WebSockets)",
+          "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
           "dates": "github.com/thefoundou/horse_racing",
           "bullets": [
             "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
-            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet’s formulas."
+            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
           ]
         }
       ]
@@ -85,7 +97,7 @@
       "entries": [
         {
           "title": "University of California, Los Angeles",
-          "dates": "June 2022",
+          "dates": "Jun 2022",
           "subline": "B.S. Physics, Minor in Bioinformatics · GPA 3.77",
           "bullets": []
         }
@@ -95,11 +107,11 @@
   "skills": [
     {
       "label": "Languages",
-      "value": "Java, TypeScript, JavaScript, SQL, Python, C++"
+      "value": "Java, TypeScript, JavaScript, SQL, Python, Scala, C++"
     },
     {
       "label": "Backend & data",
-      "value": "Spring Boot, GraphQL (federation), OpenSearch, Kafka, ETL pipelines, transactional outbox, REST APIs"
+      "value": "Spring Boot, GraphQL (federation), OpenSearch, Kafka, Spark, ETL pipelines, REST APIs"
     },
     {
       "label": "Infrastructure",
@@ -107,7 +119,7 @@
     },
     {
       "label": "AI & auth",
-      "value": "MCP servers, AI agent tooling, OIDC token exchange"
+      "value": "Model Context Protocol (MCP) servers, AI agent tooling, OpenID Connect (OIDC) token exchange"
     }
   ]
 }

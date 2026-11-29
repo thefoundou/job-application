@@ -1,6 +1,9 @@
 // Builds a resume from a JSON data file into .docx and/or .pdf.
 //   node build-resume.js <data.json> <out-path-without-extension> [docx|pdf|both]
 // PDF is rendered from HTML with headless Google Chrome.
+// An entry may list `positions: [{title, dates}]` (e.g. a promotion at one company):
+// the entry's own title/detail/dates then form the company line, and each position
+// gets its own dated line so ATS parsers record separate titles.
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -66,6 +69,11 @@ async function buildDocx(file) {
       }));
       if (e.subline) kids.push(new Paragraph({ spacing: { after: 20 }, keepNext: true,
         children: [run(e.subline, { italics: true, color: '444444' })] }));
+      for (const p of e.positions || []) kids.push(new Paragraph({
+        spacing: { after: 0 }, keepNext: true,
+        tabStops: [{ type: TabStopType.RIGHT, position: RIGHT }],
+        children: [run(p.title, { bold: true }), run('\t' + (p.dates || ''))],
+      }));
       for (const b of e.bullets || []) kids.push(new Paragraph({
         numbering: { reference: 'bullets', level: 0 }, spacing: { after: 20 }, children: [run(b)] }));
     }
@@ -99,6 +107,7 @@ function html() {
       <div class="entry">
         <div class="row"><span><b>${esc(e.title)}</b>${e.detail ? ' ' + esc(e.detail) : ''}</span><span>${esc(e.dates || '')}</span></div>
         ${e.subline ? `<div class="sub">${esc(e.subline)}</div>` : ''}
+        ${(e.positions || []).map((p) => `<div class="row"><span><b>${esc(p.title)}</b></span><span>${esc(p.dates || '')}</span></div>`).join('')}
         ${(e.bullets || []).length ? `<ul>${e.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
       </div>`).join('')}`).join('');
   const skills = R.skills.map((k) => `<div class="skill"><b>${esc(k.label)}:</b> ${esc(k.value)}</div>`).join('');
