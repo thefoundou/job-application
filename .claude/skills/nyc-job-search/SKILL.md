@@ -68,6 +68,21 @@ or syncing the tracker.
   never create accounts on job sites, and never answer voluntary demographic (EEO)
   questions — leave those for the user or choose "decline to answer" only if they say
   so. Messages and emails: draft them; the user sends.
+- **Never write or submit for "your own words" applications (Ryan's rule, Nov 2026).**
+  If a posting or its application form has either of these, Claude does not draft,
+  answer, or submit it. The job goes to status `needs_input`, and Ryan answers and
+  submits it himself:
+  1. A **writing prompt**: any free-text question asking for motivation, opinions,
+     experience or reasoning ("Why <company>?", "Tell us about…", "How do you use AI…",
+     "Describe a project…"), at any length. Short factual fields are fine: name,
+     contact, links, location, dates, yes/no, dropdowns, "How did you hear about us?".
+  2. **No-AI language** anywhere in the posting or the form: "own words", "original",
+     "unassisted", "AI-generated responses will be disqualified", "do not use ChatGPT or
+     AI tools", and similar. With no-AI language, also don't attach a Claude-written
+     cover letter. The tailored resume is still fine, since it holds only Ryan's own facts.
+
+  Required exercises or assessments (e.g. Perplexity's) also mean `needs_input`.
+  When unsure whether a field is a writing prompt, treat it as one.
 - **Tailoring is truthful keyword alignment, not stuffing.** Mirror the posting's
   wording for things the user has actually done; never add skills or tools they
   haven't used, and never use hidden/white text or keyword blocks.

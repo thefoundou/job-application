@@ -17,3 +17,11 @@ Cover letter: none (form has no cover-letter field)
 | How do you use AI in your day-to-day work? (optional) | **Ryan to write** — profile has no details on his personal AI tooling use. Don't invent. |
 | **Exercise Submission (Shared URL) — required** | **BLOCKER: Ryan must complete Perplexity's exercise and paste the shared URL.** Check the posting page for the exercise prompt. |
 | EEO / demographic | leave for Ryan |
+
+## For Ryan to answer himself
+Perplexity's form says to answer in your "own original, unassisted writing" and that AI-written answers mean permanent disqualification.
+- What are the most interesting aspects of Perplexity that you are excited to work on?
+- How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?
+- Perplexity Exercise: a shared Perplexity thread URL (Option 1 or 2).
+
+Status: needs_input — Ryan writes these and submits himself.

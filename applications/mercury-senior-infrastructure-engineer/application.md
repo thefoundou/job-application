@@ -17,7 +17,12 @@ Greenhouse (checked via public questions API; form not opened).
 | Based in US, Canada or Mexico? | Yes (US) |
 | Require visa sponsorship now or in the future? | No |
 | From where do you intend to work? | Los Angeles, CA remotely until relocating to New York City in March 2027 |
-| Why Mercury? (required) | Draft: "Mercury is building an infrastructure platform meant to serve both engineers and agents, and I have spent the last year on the agent-safety half of that: I stood up an org-wide MCP server with user-level tool permissions, OIDC token exchange and downstream credential forwarding so agents act only within a user's access. I have also taken a service to production on Kubernetes with CI/CD, and I write plans and runbooks for risky changes. I'm moving to NYC in March 2027 and can start remotely before then." |
+| Why Mercury? (required) | For Ryan to answer himself (rule: Claude does not draft writing prompts) |
 | EEO / demographic | leave for Ryan |
 
 Standard answers: Location Los Angeles, CA (relocating to New York City March 2027, can start remotely earlier where allowed); authorized to work in the US: yes; sponsorship: no; SMS/WhatsApp consent: no; EEO/demographic: leave blank.
+
+## For Ryan to answer himself
+- "Why Mercury?" (required). Also required selects: AWS experience in production; Kubernetes experience in production.
+
+Status: needs_input — Ryan writes these and submits himself.

@@ -37,7 +37,7 @@ now** button or its daily 6 AM schedule; it commits and pushes everything it mak
 - `GET '/api/jobs?status=flagged&open=all&limit=50'` → `{total, jobs:[...]}` sorted by score
 - `GET '/api/jobs/<id>'` → one job including `description` (plain text), `url`, `comp_text`,
   `score`, `score_reasons`, `notes`
-- `PATCH '/api/jobs/<id>' '<json>'` → fields: `status` (`new flagged skipped ready_to_submit
+- `PATCH '/api/jobs/<id>' '<json>'` → fields: `status` (`new flagged skipped needs_input ready_to_submit
   applied recruiter_screen technical onsite offer rejected withdrawn ghosted`), `notes`,
   `next_step`, `resume_file`, `cover_letter_file`, `applied_on` (YYYY-MM-DD),
   `interview_at` (ISO date-time)
@@ -65,6 +65,15 @@ the form questions and whether a cover letter is accepted).
 Ryan already chose these jobs, so don't second-guess fit. Only skip on a hard blocker
 (posting closed, people-manager role, requires sponsorship-incompatible clearance): then
 `PATCH {"status":"skipped","notes":"Skipped by Claude: <reason>"}` and mention it in the summary.
+
+**Writing-prompt / no-AI check (SKILL.md rule):** read the full posting and the form's
+questions (Greenhouse: `?questions=true`; Ashby/Lever: the application page). If any
+question is a writing prompt, if the posting or form has no-AI language, or if an
+exercise or assessment is required, the job is **`needs_input`**. Prepare the tailored
+resume only. Don't draft any answers, and don't write a cover letter if there is no-AI
+language. List the exact prompts in `application.md` under "For Ryan to answer himself",
+then `PATCH {"status":"needs_input","resume_file":"...","next_step":"Write: <prompts> —
+then submit yourself"}`.
 
 ## Stage 3 — Prepare the package (per job)
 
@@ -99,6 +108,10 @@ Ryan already chose these jobs, so don't second-guess fit. Only skip on a hard bl
    is available, the Google Sheet (id in `tools/config.json`), status `ready_to_submit`.
 
 ## Stage 4 — Submit (only in a live session, never unattended)
+
+Never submit a `needs_input` job. Before clicking Submit on any form, recheck it live
+for writing prompts or no-AI language that prep missed. If you find either, stop,
+leave that field blank, set the job to `needs_input`, and tell Ryan.
 
 When Ryan asks to submit: list `ready_to_submit` jobs from the app, confirm which ones,
 then for each: open the form in Chrome (Claude in Chrome), fill it from `application.md`,

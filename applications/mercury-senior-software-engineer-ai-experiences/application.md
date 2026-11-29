@@ -14,7 +14,12 @@ Greenhouse (checked via public questions API; form not opened).
 | Portfolio / Website | https://github.com/thefoundou/ (Ryan to confirm) |
 | Require visa sponsorship now or in the future? | No |
 | From where do you intend to work? | Los Angeles, CA remotely until relocating to New York City in March 2027 |
-| Why Mercury? (required) | Draft: "Command is the product I'd most like to help build: an assistant that takes action on a customer's behalf only works if the tool contracts and permissions underneath it are trustworthy. I stood up an org-wide MCP server at Apple with onboarding, user-level tool permissions and OIDC token exchange, and I work AI-native with agents and workflows integrated across development and CI/CD. I'm comfortable in TypeScript and willing to learn Haskell. I'm moving to NYC in March 2027 and can start remotely before then." |
+| Why Mercury? (required) | For Ryan to answer himself (rule: Claude does not draft writing prompts) |
 | EEO / demographic | leave for Ryan |
 
 Standard answers: Location Los Angeles, CA (relocating to New York City March 2027, can start remotely earlier where allowed); authorized to work in the US: yes; sponsorship: no; SMS/WhatsApp consent: no; EEO/demographic: leave blank.
+
+## For Ryan to answer himself
+- "Why Mercury?" (required).
+
+Status: needs_input — Ryan writes these and submits himself.
