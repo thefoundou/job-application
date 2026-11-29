@@ -7,7 +7,7 @@ Cover letter: `Tailored CVs/Ryan_Foundoulis_CV_Mercury_Infra_2026-11-29.pdf`
 Greenhouse (checked via public questions API; form not opened).
 | Field | Answer |
 |---|---|
-| Name / Email / Phone | Ryan Foundoulis / ryanfoundoulis@gmail.com / (949) 939-0855 |
+| Name / Email / Phone | Ryan Foundoulis / rfoundoulis@gmail.com / (949) 939-0855 |
 | Resume | Ryan_Foundoulis_Resume_Mercury_Infra_2026-11-29.pdf |
 | Cover letter (optional) | Ryan_Foundoulis_CV_Mercury_Infra_2026-11-29.pdf |
 | LinkedIn | https://www.linkedin.com/in/ryan-foundoulis/ |

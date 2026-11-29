@@ -7,7 +7,7 @@ Fill in the TODOs; Claude will only use what's written here or in Resume.docx.
 LinkedIn: https://www.linkedin.com/in/ryan-foundoulis/
 GitHub: https://github.com/thefoundou/
 Name: Ryan Foundoulis
-Email: ryanfoundoulis@gmail.com
+Email: rfoundoulis@gmail.com
 Phone: (949) 939-0855
 Current location: Los Angeles, CA (use on application forms). Pronouns: he/him (only where a form requires it).
 Location: relocating to New York City, planned March 2027 (resume line: "New York, NY (relocating March 2027)")

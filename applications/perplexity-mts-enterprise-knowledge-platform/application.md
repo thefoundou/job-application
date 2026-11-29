@@ -7,7 +7,7 @@ Cover letter: none (form has no cover-letter field)
 | Field | Answer |
 |---|---|
 | Name | Ryan Foundoulis |
-| Email | ryanfoundoulis@gmail.com |
+| Email | rfoundoulis@gmail.com |
 | Phone | (949) 939-0855 |
 | Resume | Ryan_Foundoulis_Resume_Perplexity_2026-11-28.pdf |
 | Location | Culver City / Los Angeles, CA — relocating to New York City March 2027 (Ryan: confirm current city) |

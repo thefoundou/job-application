@@ -15,7 +15,9 @@ Job discovery and status tracking live in the **Job Radar app**
 submits only what Ryan flags there. Read
 [references/daily-pipeline.md](references/daily-pipeline.md) whenever the task is the
 morning run, preparing flagged jobs, submitting applications, recording application news,
-or syncing the tracker.
+or syncing the tracker. Application email (rfoundoulis@gmail.com) is read by the app; read
+[references/mail-review.md](references/mail-review.md) when asked to review application
+email or when the "mail review" routine runs.
 
 ## Search criteria (check every posting against these)
 
