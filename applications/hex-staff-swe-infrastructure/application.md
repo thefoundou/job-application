@@ -8,7 +8,7 @@ Form checked 2026-11-29: no writing prompts, no no-AI language, no assessment.
 | Field | Answer |
 |---|---|
 | Name | Ryan Foundoulis |
-| Email | rfoundoulis@gmail.com |
+| Email | ryanfoundoulis@gmail.com (same as the Hex Backend (Product) application on 2026-11-28, so Hex keeps one candidate record) |
 | Resume | Ryan_Foundoulis_Resume_Hex_Infra_2026-11-29.pdf |
 | Phone Number | (949) 939-0855 |
 | Cover Letter | Ryan_Foundoulis_CV_Hex_Infra_2026-11-29.pdf |

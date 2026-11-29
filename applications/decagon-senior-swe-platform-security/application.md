@@ -8,7 +8,7 @@ Form checked 2026-11-29: no writing prompts, no no-AI language, no assessment.
 | Field | Answer |
 |---|---|
 | Name | Ryan Foundoulis |
-| Email | rfoundoulis@gmail.com |
+| Email | rfoundoulis@gmail.com (resume address; Job Radar reads this inbox) |
 | Phone Number | (949) 939-0855 |
 | LinkedIn | https://www.linkedin.com/in/ryan-foundoulis/ |
 | Resume | Ryan_Foundoulis_Resume_Decagon_Security_2026-11-29.pdf |
