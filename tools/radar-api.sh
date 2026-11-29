@@ -9,6 +9,8 @@
 #   tools/radar-api.sh PATCH '/api/jobs/ashby:hex:9fdd...' '{"status":"ready_to_submit","resume_file":"..."}'
 #   tools/radar-api.sh GET  '/api/companies/Cockroach Labs'
 #   tools/radar-api.sh PATCH '/api/companies/Hex' '{"office_address":"...","contacts":[...]}'
+#   tools/radar-api.sh GET  '/api/study/due?limit=2'
+#   tools/radar-api.sh PUT  '/api/study/Cockroach Labs' "$(cat interview-prep/cockroach-labs/study.json)"
 set -euo pipefail
 BASE="https://job-radar.ryanfoundoulis.workers.dev"
 # In a cloud routine the token comes from environment variables instead of the file.
@@ -31,6 +33,11 @@ fi
 if [[ "$PATH_Q" == /api/companies/* ]]; then
   NAME="${PATH_Q#/api/companies/}"
   PATH_Q="/api/companies/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$NAME")"
+fi
+# Study plans are per company: encode /api/study/<name>[/...] too.
+if [[ "$PATH_Q" == /api/study/* && "$PATH_Q" != /api/study/due* ]]; then
+  REST="${PATH_Q#/api/study/}"; NAME="${REST%%/*}"; TAIL="${REST#"$NAME"}"
+  PATH_Q="/api/study/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$NAME")$TAIL"
 fi
 args=(-sS --fail-with-body -X "$METHOD" "$BASE$PATH_Q"
   -H "CF-Access-Client-Id: $CF_ACCESS_CLIENT_ID" -H "CF-Access-Client-Secret: $CF_ACCESS_CLIENT_SECRET"

@@ -1,0 +1,92 @@
+{
+  "glassdoor": true,
+  "intel": {
+    "summary": [
+      "Coding is practical, not LeetCode. Two first-hand reports: one calls the online round non-LeetCode, the other built a small app that syncs with an API Hex provides.",
+      "AI tools are allowed in coding rounds, but how much you lean on them is judged. One candidate was marked down for relying on AI and then debugging code they didn't write.",
+      "The loop has a designer-led product taste round and talks with the manager and CEO or CTO, even for backend roles.",
+      "Some recruiter screens filter on stack: one went cold when the candidate said they don't use React at work. Have honest TypeScript / React / Postgres answers ready.",
+      "The SWE process is short (about 2–4 weeks; Glassdoor average 21 days), so prep has to be ready before the first call."
+    ],
+    "loop": [
+      {"stage": "Recruiter screen (~30 min)", "detail": "Background, why Hex, stack questions such as whether you use React at work.", "source": "Glassdoor, Aug 2026", "confidence": "medium"},
+      {"stage": "Cofounder or engineering leader (30 min)", "detail": "Resume, background, what you're interested in.", "source": "Glassdoor, Apr and Nov 2026", "confidence": "high"},
+      {"stage": "Online coding round", "detail": "Practical, not LeetCode.", "source": "Glassdoor, Apr 2026", "confidence": "medium"},
+      {"stage": "Backend coding (1 h)", "detail": "A backend problem; not described further.", "source": "Glassdoor, Nov 2026 (NYC)", "confidence": "medium"},
+      {"stage": "System design / architecture (1 h)", "detail": "Described as reasonable; the prompt wasn't recalled.", "source": "Glassdoor Nov 2026; PracHub Jul 2026", "confidence": "high"},
+      {"stage": "Web dev round", "detail": "Build a notes or notebook app that auto-syncs through a Hex-provided API. AI tools allowed.", "source": "PracHub Jul 2026; 1point3acres", "confidence": "high"},
+      {"stage": "Product taste (designer-led)", "detail": "Open-ended product design with constraints, e.g. a seatback entertainment screen for a budget airline.", "source": "PracHub, Jul 2026", "confidence": "medium"},
+      {"stage": "Behavioral + manager", "detail": "Standard behavioral and hiring-manager conversations.", "source": "PracHub; 1point3acres", "confidence": "medium"},
+      {"stage": "CEO / CTO chat", "detail": "Values, why Hex.", "source": "Glassdoor Apr 2026; PracHub", "confidence": "high"},
+      {"stage": "Take-home (senior/staff, 4–6 h)", "detail": "A small notebook component or data-processing extension.", "source": "techinterview.org", "confidence": "low"}
+    ],
+    "questions": [
+      {"type": "coding", "text": "Build a small app that syncs state with a remote API: debounce, save status, conflicts, retries.", "source": "PracHub, first-hand", "confidence": "high"},
+      {"type": "coding", "text": "Order notebook cells by the variables they define and read; detect cycles; re-run only what's downstream of an edit.", "source": "InterviewChamp, techinterview.org", "confidence": "low"},
+      {"type": "coding", "text": "Extract table names from a SQL string, handling comments, string literals and aliases.", "source": "InterviewChamp, techinterview.org", "confidence": "low"},
+      {"type": "coding", "text": "Decide whether two SQL queries can share a CTE.", "source": "InterviewChamp", "confidence": "low"},
+      {"type": "coding", "text": "LRU cache with O(1) get and put.", "source": "InterviewChamp (new grad)", "confidence": "low"},
+      {"type": "coding", "text": "Longest weighted path in a DAG.", "source": "InterviewChamp (new grad)", "confidence": "low"},
+      {"type": "coding", "text": "Stream SQL results with pagination and back-pressure.", "source": "techinterview.org", "confidence": "low"},
+      {"type": "domain", "text": "A SQL query question at an onsite (Blind post, Feb 2026, cited second-hand).", "source": "InterviewChamp", "confidence": "low"},
+      {"type": "design", "text": "Isolated execution of customer Python and SQL (multi-tenant kernels, sandboxing).", "source": "techinterview.org", "confidence": "low", "roles": ["Infrastructure", "Backend"]},
+      {"type": "design", "text": "Real-time collaborative notebook editing with many editors and conflict resolution.", "source": "techinterview.org, InterviewChamp, PracHub guide", "confidence": "low", "roles": ["Backend"]},
+      {"type": "design", "text": "LLM-generated SQL grounded in warehouse metadata.", "source": "techinterview.org", "confidence": "low", "roles": ["Backend", "Dev Velocity"]},
+      {"type": "design", "text": "Publish notebooks as apps.", "source": "techinterview.org", "confidence": "low", "roles": ["Backend"]},
+      {"type": "design", "text": "Add a column to a 100M-row table: backfill, move reads, drop the old shape.", "source": "PracHub guide", "confidence": "low", "roles": ["Infrastructure"]},
+      {"type": "product", "text": "Seatback entertainment screen for a budget airline: tiny color touchscreen, buttons discouraged, flight info and music.", "source": "PracHub, Jul 2026", "confidence": "medium"},
+      {"type": "behavioral", "text": "Do you use React at work?", "source": "Glassdoor, Aug 2026 (recruiter screen)", "confidence": "medium"},
+      {"type": "behavioral", "text": "Customer empathy, craft under deadline pressure, working with design and data stakeholders.", "source": "techinterview.org", "confidence": "low"}
+    ],
+    "sources": [
+      {"title": "Glassdoor — Hex interviews", "url": "https://www.glassdoor.com/Interview/Hex-Interview-Questions-E8099329.htm"},
+      {"title": "PracHub — five onsite rounds, AI feedback (Jul 2026)", "url": "https://prachub.com/interview-experiences/hex-software-engineer-interview-experience-five-onsite-rounds-and-feedback-for-leaning-too-much-on-ai"},
+      {"title": "PracHub — Hex SWE guide 2026", "url": "https://prachub.com/interview-guide/hex-software-engineer-interview-guide-2026"},
+      {"title": "1point3acres — Hex onsite 2026 (summary only)", "url": "https://www.1point3acres.com/interview/thread/1183098"},
+      {"title": "techinterview.org — Hex guide", "url": "https://www.techinterview.org/companies/hex/"},
+      {"title": "InterviewChamp — Hex new-grad questions", "url": "https://interviewchamp.ai/interview-questions/hex/swe-new-grad"},
+      {"title": "Hex blog — We took down production", "url": "https://hex.tech/blog/we-took-down-production/"}
+    ]
+  },
+  "plan": {
+    "notes": [
+      "Swaps time within your 9 hrs/week; it doesn't add hours. The general study plan's roadmap topics keep about 2 h/week.",
+      "Language: use TypeScript for Hex's practical and web rounds (Hex is a TypeScript shop) and Java for any pure-algorithm round."
+    ],
+    "sections": [
+      {"id": "now", "title": "Now, while you wait", "when": "Weeks 1–3, about 3 h/week from the general plan's coding time", "items": [
+        {"id": "use-hex", "task": "Use Hex for real: free account, a notebook with SQL + Python cells, a chart, Magic AI, then publish it as an app.", "minutes": 90, "why": "Every guide says to use the product; the product round and CEO chat assume you have.", "url": "https://hex.tech"},
+        {"id": "ts-warmup", "task": "TypeScript warm-up: fetch, async/await, error handling, a tiny Express server, types for API payloads.", "minutes": 120, "why": "The practical round is a web build; Hex runs TypeScript/Express."},
+        {"id": "build-autosave", "task": "Timed build (90 min): a notes app that autosaves to a REST API — debounce, saving/saved/failed state, retry with backoff, last-write-wins on reload.", "minutes": 90, "why": "Closest match to the reported web dev round (confirmed)."},
+        {"id": "build-cells", "task": "Timed build (60 min): given cells and the variables each defines and reads, return a run order, report cycles, and re-run only what's downstream of an edit.", "minutes": 60, "why": "Cell dependency graphs are Hex's core product logic."},
+        {"id": "build-sql-tables", "task": "Timed build (60 min): extract table names from SQL — comments, string literals, aliases, CTE names that aren't tables.", "minutes": 60, "why": "Reported in two guides."},
+        {"id": "ai-drill", "task": "Redo the autosave build with an AI assistant: write the sync logic yourself, let AI do boilerplate, explain every generated line out loud.", "minutes": 60, "why": "A candidate was marked down for leaning on AI."},
+        {"id": "why-hex", "task": "Rehearse “why Hex” and honest stack answers (TypeScript at Apple and Horse Race; Postgres 5 years with Flyway; don't overclaim React).", "minutes": 30, "why": "A recruiter screen reportedly went cold on a React question."}
+      ]},
+      {"id": "week-a", "title": "Sprint week A: before the first technical round", "when": "Starts when Hex schedules a screen", "items": [
+        {"id": "ask-recruiter", "task": "Ask the recruiter: rounds and lengths, language choice, AI-tool policy, take-home or not, which team.", "minutes": 10},
+        {"id": "build-api", "task": "Timed build (90 min): a paginated list endpoint, a validated create endpoint, and a client that loads more on scroll.", "minutes": 90},
+        {"id": "redo-autosave", "task": "Redo the autosave build from memory in 60 minutes.", "minutes": 60},
+        {"id": "design-1-backend", "task": "System design: real-time collaborative notebook editing (OT vs CRDT, presence, saving, offline). 45 min on paper, then compare with a reference.", "minutes": 90, "role": "Backend"},
+        {"id": "design-1-devvel", "task": "System design: CI for a TypeScript monorepo — remote caching, test selection, merge queue, flaky-test quarantine.", "minutes": 90, "role": "Dev Velocity"},
+        {"id": "design-1-infra", "task": "System design: isolated multi-tenant execution of customer Python/SQL kernels on Kubernetes.", "minutes": 90, "role": "Infrastructure"},
+        {"id": "postmortem", "task": "Read Hex's “We took down production” postmortem and write 3 lines on what you'd have alerted on.", "minutes": 30, "url": "https://hex.tech/blog/we-took-down-production/"},
+        {"id": "product-1", "task": "Product drill: the budget-airline seatback screen. User → goal → constraints → 2–3 options → pick one → what you'd measure.", "minutes": 30},
+        {"id": "product-2", "task": "Product drill: how should a Hex user find out their scheduled notebook failed, and fix it?", "minutes": 30},
+        {"id": "lru-dag", "task": "LRU cache and longest path in a DAG in Java, 25 minutes each.", "minutes": 60, "why": "Reported for new grads; cheap insurance."},
+        {"id": "stories-a", "task": "Say stories 1, 3 and 5 out loud and record them.", "minutes": 60}
+      ]},
+      {"id": "week-b", "title": "Sprint week B: before the onsite", "items": [
+        {"id": "design-2-backend", "task": "System design: RBAC with admin approval flows for large orgs.", "minutes": 90, "role": "Backend"},
+        {"id": "design-2-devvel", "task": "System design: an agent context layer — repo guidance, skills/hooks, sandboxed environments for coding agents, validation before merge.", "minutes": 90, "role": "Dev Velocity"},
+        {"id": "design-2-infra", "task": "System design: a zero-downtime column change on a 100M-row Postgres table, plus capacity and disk alerts.", "minutes": 90, "role": "Infrastructure"},
+        {"id": "product-3", "task": "Product drill: design Hex's CLI — the first five commands and what their output looks like.", "minutes": 30},
+        {"id": "product-4", "task": "Product drill: an analyst asks Hex's agent something their warehouse can't answer. What should happen?", "minutes": 30},
+        {"id": "mock-practical", "task": "One full timed mock of the practical round (a friend or interviewing.io).", "minutes": 90},
+        {"id": "leader-questions", "task": "Write 3 questions each for the CEO/CTO and the manager, specific to Hex's agent strategy and the team's roadmap.", "minutes": 30},
+        {"id": "stories-b", "task": "Say stories 2, 4, 6, 7 and 8 out loud, plus one about disagreeing with a design decision.", "minutes": 90},
+        {"id": "resolve-misses", "task": "Re-solve anything from week A you got stuck on.", "minutes": 60}
+      ]}
+    ]
+  }
+}

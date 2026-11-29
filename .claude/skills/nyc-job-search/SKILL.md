@@ -17,7 +17,9 @@ submits only what Ryan flags there. Read
 morning run, preparing flagged jobs, submitting applications, recording application news,
 or syncing the tracker. Application email (rfoundoulis@gmail.com) is read by the app; read
 [references/mail-review.md](references/mail-review.md) when asked to review application
-email or when the "mail review" routine runs.
+email or when the "mail review" routine runs. Read
+[references/interview-research.md](references/interview-research.md) for interview
+research and study plans (the app's Study tab), or when Ryan asks to prep for an interview.
 
 ## Search criteria (check every posting against these)
 

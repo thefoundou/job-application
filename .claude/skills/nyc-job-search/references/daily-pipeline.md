@@ -50,14 +50,19 @@ now** button or its daily 6 AM schedule; it commits and pushes everything it mak
   the list; up to 10 of `{name, title, url, location?, note?}`, `url` must be a
   `https://www.linkedin.com/in/...` profile). `<Company>` is the job's `company` exactly.
 
+- `GET /api/study/due?limit=2` → companies whose interview research is due;
+  `PUT '/api/study/<Company>' '<json>'` saves research + study plan. See
+  [interview-research.md](interview-research.md).
+
 If the helper exits with code 2 (no credentials) or the app returns 401/403, stop and
 report "Job Radar API unreachable: <reason>" — don't fall back to scanning.
 
 ## Stage 1 — Get the work
 
-`tools/radar-api.sh GET '/api/jobs?status=flagged&open=all&limit=50'`. If `total` is 0,
-write nothing, and finish with one line: "No flagged jobs — nothing to prepare." (This is
-the common case and should cost almost nothing.)
+`tools/radar-api.sh GET '/api/jobs?status=flagged&open=all&limit=50'` and
+`tools/radar-api.sh GET '/api/study/due?limit=2'`. If both totals are 0, write nothing and
+finish with one line: "Nothing flagged and no interview research due." (This is the
+common case and should cost almost nothing.) If only research is due, skip to Stage 6.
 
 **Cap: prepare at most 5 per run**, highest score first. Leave the rest flagged; they
 are picked up next run.
@@ -140,10 +145,17 @@ message naming it counts). Stop for accounts, logins, CAPTCHAs and assessments. 
 `PATCH {"status":"applied","applied_on":"<date>","next_step":"Follow up <date+14> if no reply"}`,
 save `confirmation.md` in the folder, and update `tracker.csv` and the Google Sheet.
 
+## Stage 6 — Interview research (after preparing, every run)
+
+Follow [interview-research.md](interview-research.md) for up to **2** companies from
+`/api/study/due`: research reported interview questions, build the study plan, save
+`interview-prep/<slug>/study.json`, and PUT it to the app.
+
 ## Stage 5 — Summary
 
 Finish the run with 2–4 lines: how many flagged, which were prepared (company — role —
-files), anything Ryan must answer before submitting, anything skipped and why.
+files), anything Ryan must answer before submitting, anything skipped and why, and which
+companies got study plans (and whether Glassdoor was readable).
 
 ## Recording news
 
