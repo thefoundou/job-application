@@ -1,0 +1,102 @@
+{
+  "glassdoor": false,
+  "intel": {
+    "summary": [
+      "Coding screens are stateful class builds with follow-ups, not one-off puzzles. The recipe cart (bulk discounts, then undo/redo or versioned checkout) shows up in at least four 2026 reports across PracHub and 1point3acres, and a CSAT sliding-window tracker in another.",
+      "Expect a recruiter call, one or two 45-minute coding screens (CoderPad is mentioned), a design or data-modeling screen, then an onsite of about four rounds: AI-assisted coding, system design, a project deep dive and behavioral.",
+      "Design prompts are Decagon's own product: an agent runtime (senior report), a rule service for agent behavior with drafts, publish and rollback (really data modeling), and the security architecture of Decagon's chatbot. That last one maps straight onto Platform Security.",
+      "The behavioral and culture round asks for a project, a project that went wrong, and how you use AI day to day. One candidate was cut right after it, so treat it as a real gate.",
+      "Glassdoor blocked the fetch (403). Two different companies share the name on Glassdoor; E2972902 is the Lagos talent firm, so its reviews were left out. Nothing first-hand was found on Reddit, Blind or LeetCode Discuss.",
+      "Data Infrastructure has no role-specific reports. Its plan items come from the posting (Kafka, Flink, Airflow, ClickHouse, Terraform, customer-managed deployments) and Decagon's voice-latency and peak-load posts."
+    ],
+    "loop": [
+      {"stage": "Recruiter / hiring call", "detail": "Logistics and fit: start date, location (in office), on-call, comp. Quick to schedule the coding screen afterwards.", "source": "PracHub, Sep 2026; Glassdoor search summary", "confidence": "high"},
+      {"stage": "Technical phone screen (~45 min)", "detail": "One stateful class problem with follow-ups, in a shared editor (CoderPad mentioned). Recipe cart or CSAT tracker are the reported prompts.", "source": "PracHub Apr, Jul, Sep 2026; 1point3acres Apr–Jun 2026", "confidence": "high"},
+      {"stage": "Second coding round", "detail": "A backtracking or algorithm problem, e.g. count all legal tic-tac-toe games. Interviewer gave few hints.", "source": "PracHub, Jul 2026; 1point3acres (AI Engineer, Jul 2026)", "confidence": "high"},
+      {"stage": "System design / data-modeling screen", "detail": "Can be pitched as system design but scoped to data models, APIs and data flow, with scale out of scope. Another candidate got the chatbot's security architecture.", "source": "PracHub, Oct and Sep 2026", "confidence": "medium"},
+      {"stage": "Onsite (~4 rounds)", "detail": "AI coding, system design, project deep dive, behavioral. Details are behind a login on 1point3acres.", "source": "1point3acres, Apr–Jun 2026 (summary only)", "confidence": "medium"},
+      {"stage": "Onsite system design (senior)", "detail": "Design an agent runtime. The prompt was broad, so the candidate had to set the scope themselves.", "source": "Exponent/Aced, senior SWE, 2026", "confidence": "medium"},
+      {"stage": "Culture / behavioral screen", "detail": "Walk through a project, one that went wrong, and how you use AI. Rejection followed immediately for one candidate.", "source": "PracHub, Sep 2026", "confidence": "medium"},
+      {"stage": "Hiring manager behavioral", "detail": "Listed after coding and design onsite rounds in one review.", "source": "Glassdoor search summary (page not read)", "confidence": "low"}
+    ],
+    "questions": [
+      {"type": "coding", "text": "Recipe shopping cart: add/remove recipes, ingredient totals across recipes qualify for bulk discounts; get total discounts.", "source": "PracHub Jul 2026; 1point3acres May and Jul 2026", "confidence": "high"},
+      {"type": "coding", "text": "Cart follow-up: undo and redo of add/remove, reusing the same update logic and avoiding a full recompute after each history step.", "source": "PracHub Sep 2026; 1point3acres Apr–Jun 2026", "confidence": "high"},
+      {"type": "coding", "text": "Cart follow-up: every operation creates a version; checkout of an older version discards newer ones. Store an operation log, not full snapshots.", "source": "PracHub, Jul 2026", "confidence": "medium"},
+      {"type": "coding", "text": "Cart follow-up: nested begin, commit and abort transactions.", "source": "PracHub question page, Jul 2026", "confidence": "low"},
+      {"type": "coding", "text": "CSAT tracker: window size, record (conversation id, 1–5 score, increasing timestamp), average in the window to 2 decimals; then update a score if still in window; then the score at percentile p.", "source": "PracHub, Apr 2026", "confidence": "medium"},
+      {"type": "coding", "text": "Count every legal tic-tac-toe game from an empty board, X first, ending on a win or full board; move orders count separately.", "source": "PracHub Jul 2026; 1point3acres AI Engineer Jul 2026", "confidence": "high"},
+      {"type": "design", "text": "Design a rule management service for AI agent behavior (tone, length, topic limits) with drafts, publishing and rollback; an external renderer reads the active rules.", "source": "PracHub, Oct 2026", "confidence": "medium"},
+      {"type": "design", "text": "Design the security architecture for Decagon's chatbot.", "source": "PracHub, Sep 2026", "confidence": "medium", "roles": ["Platform Security"]},
+      {"type": "design", "text": "Design an agent runtime system.", "source": "Exponent/Aced, senior SWE, 2026", "confidence": "medium"},
+      {"type": "design", "text": "Design a web crawler.", "source": "1point3acres, Oct–Dec 2026 (title only)", "confidence": "low"},
+      {"type": "design", "text": "Design the system behind the cooking-app cart.", "source": "1point3acres, Apr–Jun 2026 (title only)", "confidence": "low"},
+      {"type": "design", "text": "Telemetry and streaming platform; air-gapped customer deployments; a Slack-like messaging app.", "source": "PracHub guide (aggregate, no named candidate)", "confidence": "low", "roles": ["Data Infrastructure"]},
+      {"type": "design", "text": "Single-domain chatbot (ML system design).", "source": "PracHub question page, Apr 2026", "confidence": "low"},
+      {"type": "domain", "text": "Write clean async Python/TypeScript and explain how async patterns behave under load.", "source": "PracHub guide (aggregate)", "confidence": "low"},
+      {"type": "behavioral", "text": "Walk through a project, a project that went wrong, and how you use AI in your work.", "source": "PracHub, Sep 2026", "confidence": "medium"},
+      {"type": "behavioral", "text": "Walk through one technically challenging past project in depth.", "source": "PracHub question page; Glassdoor search summary", "confidence": "medium"},
+      {"type": "behavioral", "text": "Owning a large project end to end, prioritizing competing demands, why hire you.", "source": "PracHub guide (aggregate)", "confidence": "low"}
+    ],
+    "sources": [
+      {"title": "Glassdoor — Decagon (AI) interviews (fetch blocked; search summary only)", "url": "https://www.glassdoor.com/Interview/Decagon-Interview-Questions-E11019880.htm"},
+      {"title": "PracHub — cart versioning, then tic-tac-toe (Jul 2026)", "url": "https://prachub.com/interview-experiences/decagon-software-engineer-interview-experience-shopping-cart-versioning-then-rejected-on-tic-tac-toe"},
+      {"title": "PracHub — rejected after onsite culture screen (Sep 2026)", "url": "https://prachub.com/interview-experiences/decagon-software-engineer-interview-experience-rejected-after-the-onsite-culture-screen"},
+      {"title": "PracHub — design screen that was data modeling (Oct 2026)", "url": "https://prachub.com/interview-experiences/decagon-software-engineer-interview-experience-a-system-design-screen-that-was-really-data-modeling"},
+      {"title": "PracHub — CSAT tracker phone screen (Apr 2026)", "url": "https://prachub.com/interview-experiences/decagon-software-engineer-interview-experience-csat-tracker-question-on-the-phone-screen"},
+      {"title": "PracHub — Decagon SWE guide 2026", "url": "https://prachub.com/interview-guide/decagon-software-engineer-interview-questions-guide-2026"},
+      {"title": "PracHub — implement a recipe cart", "url": "https://prachub.com/interview-questions/implement-a-recipe-cart"},
+      {"title": "1point3acres — Decagon reports list (titles only)", "url": "https://www.1point3acres.com/interview/company/decagon"},
+      {"title": "1point3acres — onsite overview (summary only)", "url": "https://www.1point3acres.com/interview/thread/1184822"},
+      {"title": "1point3acres — cooking app cart screen (summary only)", "url": "https://www.1point3acres.com/interview/thread/1177948"},
+      {"title": "Exponent/Aced — senior SWE, agent runtime design", "url": "https://www.aced.io/experiences/decagon-senior-software-engineer-interview-1a5139"},
+      {"title": "Norah — Decagon SWE guide (aggregate)", "url": "https://interview.norahq.com/interview-guides/decagon-software-engineer-interview-guide-2026"},
+      {"title": "Decagon — Security and trust", "url": "https://www.decagon.ai/security"},
+      {"title": "Decagon blog — Always-on agents for the holidays", "url": "https://decagon.ai/blog/always-on-agents-for-the-holidays-and-beyond"},
+      {"title": "Decagon blog — Real-time voice AI on Modal", "url": "https://decagon.ai/blog/real-time-voice-ai-on-modal"},
+      {"title": "Decagon blog — Why we built AOP", "url": "https://decagon.ai/blog/why-we-built-aop"},
+      {"title": "Decagon blog — Trace View", "url": "https://decagon.ai/blog/decagon-trace-view"},
+      {"title": "Together AI — Decagon sub-second voice case study", "url": "https://together.ai/customers/decagon"},
+      {"title": "Decagon engineering blog — welcome post", "url": "https://engineering.decagon.ai/blog/welcome-to-the-blog"}
+    ]
+  },
+  "plan": {
+    "notes": [
+      "Swaps time within your 9 hrs/week; it doesn't add hours. The 'now' items take about 3 h/week from the general plan's coding block (NeetCode roadmap keeps about 2 h/week) and the design practice slots.",
+      "Language: Java for the coding screens (stateful class builds suit it, and it's your daily language). Confirm with the recruiter; if they prefer Python, do the cart and CSAT builds once in Python too.",
+      "Both roles are in the same Infrastructure org, so expect one recruiter and one loop. Prepare both design #1s before the design round in case the recruiter can't say which team is interviewing."
+    ],
+    "sections": [
+      {"id": "now", "title": "Now, while you wait", "when": "Weeks 1–3, about 3 h/week from the general plan's coding and design time", "items": [
+        {"id": "use-decagon", "task": "Read Decagon's product pages on AOPs, Trace View and Security; write 5 lines on how an AOP becomes a running agent and where customer data flows.", "minutes": 45, "why": "Design prompts are Decagon's own product (agent runtime, rule service, chatbot security).", "url": "https://decagon.ai/blog/why-we-built-aop"},
+        {"id": "build-recipe-cart", "task": "Timed build (45 min, Java): recipe cart — add/remove recipes, aggregate ingredients, bulk discount totals. Write your own tests.", "minutes": 60, "why": "The most-reported phone screen (4+ reports in 2026).", "url": "https://prachub.com/interview-questions/implement-a-recipe-cart"},
+        {"id": "build-cart-undo", "task": "Extend the cart: undo/redo using inverse operations through the same add/remove path; then versions with checkout that discards newer ones (operation log, not snapshots). Say the space trade-off out loud.", "minutes": 75, "why": "Every cart report has an undo/redo or versioning follow-up."},
+        {"id": "build-csat-tracker", "task": "Timed build (45 min): CSAT tracker with a time window, average to 2 decimals, in-window score update, then percentile p. Discuss deque vs sorted structure for the percentile.", "minutes": 60, "why": "Reported phone screen; the candidate passed only after catching their own bugs while testing."},
+        {"id": "tictactoe-count", "task": "Count all legal tic-tac-toe games with backtracking in 30 minutes (answer to check: 255,168). Then add memoization over board states.", "minutes": 45, "why": "Reported second coding round; the candidate who got it struggled with the backtracking."},
+        {"id": "ai-usage-story", "task": "Write and rehearse a 2-minute answer on how you use AI tools day to day: the agent/skill ecosystem you built, where you don't trust it, how you review generated code.", "minutes": 30, "why": "Asked directly in the culture screen; Platform Security also lists AI-assisted tooling as a requirement."}
+      ]},
+      {"id": "week-a", "title": "Sprint week A: before the first technical round", "when": "Starts when Decagon schedules a screen", "items": [
+        {"id": "ask-recruiter", "task": "Ask the recruiter: which team (Security or Data Infra) owns the loop, number and order of rounds, language choice, AI-tool policy in the onsite coding round, and whether the design round is data modeling or scale.", "minutes": 10},
+        {"id": "cart-transactions", "task": "Add nested begin/commit/abort to the cart from memory in 45 minutes.", "minutes": 45, "why": "Listed as a harder cart follow-up."},
+        {"id": "redo-cart", "task": "Redo the full cart (discounts + undo/redo + versions) from a blank file in 60 minutes, talking throughout.", "minutes": 60},
+        {"id": "design-rule-service", "task": "Data-modeling drill: agent rule service with drafts, publish, rollback, and a renderer that reads the active version. Tables, APIs, version pointers, audit trail. 45 min on paper.", "minutes": 60, "why": "Reported design screen that was really data modeling."},
+        {"id": "design-1-security", "task": "System design: security architecture for a multi-tenant customer-support chatbot — tenant isolation, SSO, short-lived scoped tokens for agent tool calls, secrets, PII redaction in logs, prompt-injection defenses, audit logs.", "minutes": 90, "why": "Reported design screen; draws on your MCP server work (OIDC token exchange, per-user tool permissions).", "role": "Platform Security", "url": "https://www.decagon.ai/security"},
+        {"id": "design-1-data", "task": "System design: conversation telemetry pipeline — events into Kafka, Flink aggregation, ClickHouse for customer dashboards, BigQuery for batch; partitioning, late events, p99 query latency, backfills.", "minutes": 90, "why": "Posting's core stack; a telemetry/streaming prompt is listed in the aggregate guide.", "role": "Data Infrastructure"},
+        {"id": "gcp-iam", "task": "Read up on GCP IAM (service accounts, workload identity, org policies) and Terraform policy-as-code (OPA/Conftest or Sentinel). Write how you'd enforce no public buckets in CI.", "minutes": 60, "why": "GCP and policy-as-code are your fit gaps; Decagon hosts on Google Cloud.", "role": "Platform Security"},
+        {"id": "clickhouse-basics", "task": "Read ClickHouse MergeTree basics: ORDER BY keys, partitions, materialized views, ingestion from Kafka. Write 5 lines comparing it to OpenSearch for analytics.", "minutes": 60, "why": "ClickHouse is a named must-have you haven't used.", "role": "Data Infrastructure"},
+        {"id": "stories-a", "task": "Say stories 3, 4 and 5 out loud and record them; prepare to draw the outbox-to-Kafka design for the deep dive.", "minutes": 60, "why": "A project deep dive is a reported round."}
+      ]},
+      {"id": "week-b", "title": "Sprint week B: before the onsite", "items": [
+        {"id": "design-agent-runtime", "task": "System design: an agent runtime — conversation state, AOP steps, tool calls to customer APIs, LLM provider routing and fallback, timeouts, tracing. Scope it yourself in the first 5 minutes.", "minutes": 90, "why": "Reported senior onsite prompt; the candidate found it vague, so practice setting scope."},
+        {"id": "design-2-security", "task": "System design: a golden-path service template — repo scaffold, CI with Semgrep and dependency scans, signed images, Kubernetes pod security and network policy, secrets from a manager, default dashboards.", "minutes": 90, "role": "Platform Security"},
+        {"id": "design-2-data", "task": "System design: shipping the data platform into a customer-managed or air-gapped environment — what runs in-cluster, upgrades, telemetry you can still collect.", "minutes": 90, "role": "Data Infrastructure"},
+        {"id": "peak-load-post", "task": "Read Decagon's holiday-readiness and Modal voice-latency posts; write 3 questions they raise (load shedding, p90 targets) for your interviewers.", "minutes": 30, "url": "https://decagon.ai/blog/always-on-agents-for-the-holidays-and-beyond"},
+        {"id": "web-crawler", "task": "Classic design: web crawler (frontier, politeness, dedup, distributed workers) in 45 minutes.", "minutes": 60, "why": "One late-2026 design report names it (title only)."},
+        {"id": "mock-coding", "task": "One full timed mock of a stateful class problem with 2 follow-ups (a friend or interviewing.io), including an AI-assisted pass where you explain every generated line.", "minutes": 90, "why": "The onsite has an AI coding round."},
+        {"id": "leader-questions", "task": "Write 3 questions each for the hiring manager and an infra leader: founding-engineer scope, on-call load, customer-managed deployments, security roadmap.", "minutes": 30},
+        {"id": "stories-b", "task": "Say stories 1, 2, 6, 7 and 8 out loud; make sure 8 works as 'a project that went wrong'.", "minutes": 90, "why": "The culture screen asks for a failed project and cut a candidate."},
+        {"id": "resolve-misses", "task": "Re-solve anything from week A you got stuck on.", "minutes": 60}
+      ]}
+    ]
+  }
+}
