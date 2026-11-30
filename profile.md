@@ -30,6 +30,8 @@ TODO: LinkedIn shows Fincons ending Jul 2025 and the headline still says Fincons
 - Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.
   (Tech lead, not people manager. TODO, optional: which 3 projects in general terms — is the search platform one?)
 - Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding. (Uses OIDC token exchange against the company identity provider; permissions are user-level and group-based.)
+- Built MCP integrations for production incident response: automatic OIDC personal token minting, read-only production API collections (GraphQL reads go over POST), read-only database access with enough schema context for ad hoc SQL, and on-demand log ingestion. Large-release incidents that took 2–4 hours to triage and hot-fix are now solved within an hour. (Ryan, 2026-11-29)
+- Multi-agent development workflow: architecture, developer and review agents; project-specific skill packages (app use cases, framework standards for Java, JS, React, GraphQL and federation); PR security-review agents that block merges until insecure code, packages or exposed secrets are fixed. (Ryan, 2026-11-29)
 - Built and lead an inventory search platform from scratch combining media-asset data from 4 source systems, served through GraphQL, Apple's federated supergraph and AI agent tooling.
 - Designed a GraphQL/OpenSearch service (Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping.
 - Built an ETL pipeline and event-driven index refresh (transactional outbox → Kafka). Completed a backfill of about 2.5M rows and replaced full reindexing with per-asset updates.
@@ -58,7 +60,8 @@ Contracted full-time to DIRECTV, then moved to the Apple placement in Dec 2023. 
 ## Education
 University of California, Los Angeles (UCLA) — B.S. Physics, minor in Bioinformatics, class of 2022
 Graduated June 2022, GPA 3.77
-TODO: honors, relevant coursework (CS32 — OOP / data structures in C++)
+Graduate of the Honors Collegium Interdisciplinary Program (Pilot Class)
+TODO: relevant coursework (CS32 — OOP / data structures in C++)
 
 ## Skills
 Languages: Java, TypeScript, JavaScript, SQL, Python (all used at Apple); C++ (coursework/projects)
