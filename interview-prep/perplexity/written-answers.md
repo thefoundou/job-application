@@ -1,6 +1,6 @@
 # Perplexity: Ryan's own written answers
 
-Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim (Q2 is his revised version).
+Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim (Q2 is his final revised version).
 These are the answers to the two free-text questions on the Perplexity application forms
 (all 12 Perplexity roles ask the same two).
 
@@ -17,7 +17,7 @@ I have been following Perplexity's recent release of Advanced Deep Research (as 
 
 ## 2. How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?
 
-Under-appreciated benefits: The versatility of MCP integrations that can be tailored to as niche a use case as necessary. The best case of this is the Production Incident Readiness MCP mentioned below. Having driven incident scenarios to resolution both before and after this integration, I have noticed a large change in responsiveness and preparedness with which situations can be diagnosed and corrected, leading to significantly smaller impacts and shorter outages. Prior to this integration, incidents that occurred during large releases would have a triage and hot-fix response that often took around 2-4 hours (depending on complexity of issue). With the integration of the Production Incident Readiness MCP we have had production incidents that would have been in that time range to solve being completed in less than an hour.  
+Under-appreciated benefits: The versatility of MCP integrations that can be tailored to as niche a use case as necessary. The best case of this is the Production Incident Readiness MCP mentioned below. Having driven incident scenarios to resolution both before and after this integration, I have noticed a large change in responsiveness and preparedness with which situations can be diagnosed and corrected, leading to significantly smaller impacts and shorter outages. Prior to this integration, incidents that occurred during large releases would have a triage and hot-fix response that often took around 2-4 hours (depending on complexity of issue). With the integration of the Production Incident Readiness MCP we have had similar scale production incidents that are solved within an hour.  
 
 Biggest Pain Point: The biggest pain point I have experienced thus far is keeping my team aligned with best AI development related practices. I find there is the need to promote continued close engagement with the code / codebase devs are working on. I have dealt with scenarios where developers revert to rubber-stamping work from AI agents and lose ownership over code bases, which can lead to poor readiness in scenarios like production incidents if not addressed. 
 
@@ -64,5 +64,7 @@ AI usage in day-to-day work (Apple):
 - Production incident MCP (read-only APIs, DB, logs): guardrails, blast radius,
   auditing, and the claimed 2–4 h → under 1 h triage/hot-fix drop: have one specific
   incident ready to walk through.
+- "Read-only" POST calls: GraphQL sends queries (reads) as POST, so the tool allows
+  query operations only, no mutations. Say it in one line if asked.
 - PR security-review agents that block merges: false positives, how overrides work.
 - Team pain point: how you keep engineers owning AI-written code (reviews, practices).
