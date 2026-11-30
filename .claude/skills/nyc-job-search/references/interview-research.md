@@ -66,7 +66,10 @@ Rules:
 
 Inputs: the research, every posting at the company, `fit.md` gaps, `profile.md`, and the
 general plan in `study-plan.md` (9 hrs/week, Java for algorithms, NeetCode roadmap,
-stories 1–8, system design list).
+stories 1–8, system design list). Also `interview-prep/<slug>/written-answers.md` when it
+exists: Ryan's own answers to the company's application questions. Add items that prepare
+him to expand on and defend what he claimed there (its "likely to probe" list), and tie
+stories to those claims. Never edit or rewrite his answers.
 
 - **Swap time within the 9 hrs/week; don't add hours.** Say what it replaces.
 - Sections (use these ids unless there's a reason not to):
