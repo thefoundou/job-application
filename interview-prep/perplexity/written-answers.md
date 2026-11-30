@@ -1,6 +1,6 @@
 # Perplexity: Ryan's own written answers
 
-Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim.
+Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim (Q2 is his revised version).
 These are the answers to the two free-text questions on the Perplexity application forms
 (all 12 Perplexity roles ask the same two).
 
@@ -17,6 +17,11 @@ I have been following Perplexity's recent release of Advanced Deep Research (as 
 
 ## 2. How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?
 
+Under-appreciated benefits: The versatility of MCP integrations that can be tailored to as niche a use case as necessary. The best case of this is the Production Incident Readiness MCP mentioned below. Having driven incident scenarios to resolution both before and after this integration, I feel a large change in responsiveness and preparedness with which situations can be diagnosed and corrected, leading to significantly smaller impacts and shorter outages.
+
+Biggest Pain Point: The biggest pain point I have experienced thus far is keeping my team aligned best AI development related practices. I find there is the need to promote continued close engagement with the code / codebase devs are working on. I have dealt with scenarios where developers revert to rubber-stamping work from AI agents and lose ownership over code bases, which can lead to poor readiness in scenarios like production incidents if not addressed. 
+
+
 AI usage in day-to-day work (Apple):
 - I have created project specific skill packages for developers' agents to use with the following skills:
    - Understanding of application use cases, goals, and user expectations
@@ -26,12 +31,12 @@ AI usage in day-to-day work (Apple):
     - Agent Team "Roles" involved in feature development process:
        - Architecture Agent: Responsible for working with Developers on translating feature requirement docs / JIRA tickets and epics into actionable code plans. Works through Infrastructure requirements, pitfalls, standard practice and integrating newest framework features and capabilities.
        - Developer Agent: Responsible for translating code plans into feature changes.
-       - Review Agent: Responsible for reviewing work done by the developer agent compared against the expectations set by Architecture agent. Will often communication between Architecture and Developer agent if implementation is seemingly misaligned 
+       - Review Agent: Responsible for reviewing work done by the developer agent compared against the expectations set by Architecture agent. Will often communicate between Architecture and Developer agent if implementation is seemingly misaligned 
 
 - Personally stood up organization wide flexible MCP:
    - Created open framework MCP within which any Apple internal projects could be easily onboarded. 
    - By onboarding, any application becomes an accessible MCP server for agents to work with
-   - Operated within Apples OIDC personal token security and App-to-App protocols: 
+   - Operated within Apple's OIDC personal token security and App-to-App protocols: 
       - Automatically integrates with existing user/application permissions to grant granular tool level access or impose data restrictions
 
 - I have created MCP integrations that have full end-to-end flow of the following to expedite Production incident diagnoses and responses:
@@ -43,13 +48,9 @@ AI usage in day-to-day work (Apple):
 - Integrated GitHub Devx-ai / security protocol agents to review every PR opened for any and all known security risks, disallowing merges until all risks (insecure code, packages, secret / ids / tokens) are taken care of 
 
 - Apple Internal Engineering skill package integration
-   - Apple Internal Development Security protocals: 
+   - Apple Internal Development Security protocols: 
       - User OIDC token minting, reception, management
       - App-to-App secure communication standards
-
-Under-appreciated benefits: The versatility of MCP integrations that can be tailored to as niche a use case as necessary. The best case of this is the Production Incident Readiness MCP mentioned above. Having driven incident scenarios to resolution both before and after this integration, it is a large change in speed and responsiveness with which situations can be diagnosed and corrected, leading to significantly smaller impacts and shorter outages.
-
-Biggest Pain Point: The biggest pain point I have experienced thus far is keeping my team aligned and up-to-date on best AI development related practices. I find the issues tends to be two-fold. The first is the need to promote continued close engagement with the code / codebase devs are working on. I have dealt with scenarios where developers revert to rubber-stamping work from AI agents and lose ownership over code bases, which can lead to poor readiness in scenarios like production incidents if not addressed. The pain point, although it really is a positive is that at the rate at which AI driven development is progressing, we need to stay on top of the newest abilities / frameworks of development tools and other CICD related tools. If not constantly staying on top of those new abilities, you are missing out on leveraging the tools to their best ability and bringing the best to the project / company overall.
 
 ## For the study plan: claims an interviewer is likely to probe
 
