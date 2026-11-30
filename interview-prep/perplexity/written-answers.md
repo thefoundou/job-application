@@ -13,7 +13,7 @@ When I was a student at UCLA, I had the opportunity to work as a part of a Bioin
 
 I have been fascinated with how those LLMs (and later generalized AI) opened entirely new avenues of computational analysis and discovery. This is especially true when I consider how it put that power into my hands. With Perplexity, I am excited to work towards delivering the same curiosity-facilitating experience to others that I am grateful to have had years ago.
 
-I have been following Perplexity's recent release of Advanced Deep Research and efforts to develop tools that promote well resourced, grounded, curiosity and exploration. Where my previous experiences afforded me the opportunity to explore the user facing side of these tools and initial model tuning, working at Perplexity would allow me to use my years of expertise with cloud based infrastructure to drive the state of AI tooling forward. To contribute to the advancement of AI tools that may help someone in a similar position as I was years ago is an aspect I am very excited for.
+I have been following Perplexity's recent release of Advanced Deep Research and efforts to develop tools that promote well-resourced, grounded curiosity and exploration. While my previous experiences afforded me the opportunity to explore the user-facing side of these tools and initial model tuning, working at Perplexity would allow me to use my years of expertise with cloud-based infrastructure to drive the state of AI tooling forward. To contribute to the advancement of AI tools that may help someone in a similar position to the one I was in years ago is an aspect I am very excited for.
 
 ## 2. How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?
 
@@ -58,7 +58,7 @@ AI usage in day-to-day work (Apple):
   be ready on the model, data and what you personally built.
 - Perplexity product named: Advanced Deep Research (Feb 2026, DRACO benchmark); use it
   hands-on. Also know Computer, SPACE sandbox, CobbleDB and Frontier Research.
-- "Years of expertise with cloud based infrastructure": tie to Kubernetes, the index
+- "Years of expertise with cloud-based infrastructure": tie to Kubernetes, the index
   migration and incident response with concrete examples.
 - Multi-agent workflow (architecture / developer / review agents): how handoffs, context
   and misalignment are handled; one concrete example.
