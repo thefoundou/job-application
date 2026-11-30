@@ -1,6 +1,6 @@
 # Perplexity: Ryan's own written answers
 
-Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim (Q2 is his final revised version).
+Written by Ryan himself (Perplexity bans AI-written answers). Saved 2026-11-29, verbatim (final revised versions of both).
 These are the answers to the two free-text questions on the Perplexity application forms
 (all 12 Perplexity roles ask the same two).
 
@@ -11,9 +11,9 @@ interview study plan can prepare Ryan to talk about, and be probed on, what he c
 
 When I was a student at UCLA, I had the opportunity to work as a part of a Bioinformatics research team that utilized some of the earliest LLM frameworks (Google's "Attention Is All You Need" paper from 2017 was our gold standard for building out Transformer architecture) to find connections between psychiatric disorder diagnoses and patients' genetic profiles. It was one of the most intriguing and eye-opening moments to experience a cutting edge tool capable of finding connections between something as esoteric as our human conscious experiences and the fundamental building blocks that act as our biological blueprints.
 
-I have been fascinated with how those LLM's (and later generalized AI) opened entirely new avenues of computational analysis and discovery. Especially when I consider how it put that power into my hands. With Perplexity, I am excited to work towards delivering the same curiosity-facilitating experience to others that I am grateful to have had years ago.
+I have been fascinated with how those LLMs (and later generalized AI) opened entirely new avenues of computational analysis and discovery. This is especially true when I consider how it put that power into my hands. With Perplexity, I am excited to work towards delivering the same curiosity-facilitating experience to others that I am grateful to have had years ago.
 
-I have been following Perplexity's recent release of Advanced Deep Research (as well as Frontier). I am interested in working in the realm of Perplexity that provides the next level of tools that engage in and promote well resourced, grounded, curiosity and exploration. Tools that are the future of research, the latest evolution of the early tools I got to use years ago.
+I have been following Perplexity's recent release of Advanced Deep Research and efforts to develop tools that promote well resourced, grounded, curiosity and exploration. Where my previous experiences afforded me the opportunity to explore the user facing side of these tools and initial model tuning, working at Perplexity would allow me to use my years of expertise with cloud based infrastructure to drive the state of AI tooling forward. To contribute to the advancement of AI tools that may help someone in a similar position as I was years ago is an aspect I am very excited for.
 
 ## 2. How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?
 
@@ -56,7 +56,10 @@ AI usage in day-to-day work (Apple):
 
 - UCLA research: transformer-based models linking psychiatric diagnoses to genetic data;
   be ready on the model, data and what you personally built.
-- Perplexity products named: Advanced Deep Research and Frontier; know them hands-on.
+- Perplexity product named: Advanced Deep Research (Feb 2026, DRACO benchmark); use it
+  hands-on. Also know Computer, SPACE sandbox, CobbleDB and Frontier Research.
+- "Years of expertise with cloud based infrastructure": tie to Kubernetes, the index
+  migration and incident response with concrete examples.
 - Multi-agent workflow (architecture / developer / review agents): how handoffs, context
   and misalignment are handled; one concrete example.
 - Org-wide MCP framework with OIDC and app-to-app permissions: onboarding model,
