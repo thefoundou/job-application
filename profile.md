@@ -13,7 +13,7 @@ Current location: Los Angeles, CA (use on application forms). Pronouns: he/him (
 Location: relocating to New York City, planned March 2027 (resume line: "New York, NY (relocating March 2027)")
 
 ## Work authorization / logistics
-- Fully authorized to work in the US; no sponsorship needed.
+- U.S. citizen; fully authorized to work in the US; no sponsorship needed. (Confirmed by Ryan 2026-11-30.)
 - Can start any time if the company allows remote work until the March 2027 move; otherwise start on arrival in NYC.
 - Open to up to 5 days a week in office if the job requires it.
 

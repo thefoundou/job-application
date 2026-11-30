@@ -22,6 +22,6 @@ Form checked by Job Radar: 2026-11-30 (greenhouse), verdict ok
 | Receive alerts for similar jobs? (optional) | Ryan to choose (optional) |
 | Will you now or in the future require employment sponsorship? | No |
 | Have you ever worked at MongoDB before? | No |
-| Can you confirm that you meet the special requirements for this role, specifically being a U.S. Citizen? | **Ryan to confirm** (profile records work authorization only, not citizenship) |
+| Can you confirm that you meet the special requirements for this role, specifically being a U.S. Citizen? | Yes (Ryan confirmed U.S. citizen, 2026-11-30) |
 | Location | Los Angeles, CA (relocating to New York City March 2027, can start remotely earlier) |
 | EEO / demographic | leave for Ryan |
