@@ -1,0 +1,12 @@
+{
+  "date": "November 30, 2026",
+  "company": "Robinhood",
+  "role": "Senior Software Engineer, Web3 Backend",
+  "greeting": "Dear Robinhood hiring team,",
+  "paragraphs": [
+    "The Web3 Backend role asks for correctness, fault tolerance and auditability as hard requirements in event-driven distributed systems. That is how I've built backend systems for the last three years, and I'd like to apply it to Robinhood Wallet and Tokenization.",
+    "I'm tech lead for a 10-person team across 3 projects at Apple's Media & Entertainment Services engineering team (contract via Fincons Group). I built the ETL pipeline and event-driven index refresh for a media-asset search platform (transactional outbox to Kafka), backfilled about 2.5M rows, and led a three-phase index migration with a written plan, runbook and parity checks so search was never disrupted. I also took a new service to production on Kubernetes with CI/CD. I haven't built on-chain systems yet, and I'm keen to learn EVM and smart contract integration on a team doing it for real.",
+    "I'm relocating to New York in March 2027 and can start sooner if remote work is allowed until then. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

@@ -1,0 +1,12 @@
+{
+  "date": "November 30, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (Online Storage)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "Your Online Storage team runs managed databases that every Affirm service depends on, where migrations have to finish with zero downtime. That reliability-first work is what I've done on my own projects for three years, and I'd like to do it at Affirm's scale.",
+    "I'm tech lead for a 10-person team across 3 projects at Apple's Media & Entertainment Services engineering team (contract via Fincons Group). I have about five years of PostgreSQL, including full database management and Flyway schema migrations, and three years owning Kubernetes applications end to end with their CI/CD. I led a three-phase search index migration with a written plan, runbook and parity checks and no disruption to search, and I backfilled about 2.5M rows through an event-driven pipeline. My hands-on MySQL, TiDB and proxy experience is limited, and I'm ready to go deep on them.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}
