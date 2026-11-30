@@ -10,7 +10,7 @@ Form checked via the Greenhouse API (2026-11-29): no free-text writing prompts a
 |---|---|
 | First / Last name | Ryan / Foundoulis |
 | Preferred name | Ryan |
-| Email | ryanfoundoulis@gmail.com |
+| Email | rfoundoulis@gmail.com |
 | Phone | (949) 939-0855 |
 | Resume/CV | Ryan_Foundoulis_Resume_Affirm_Lakehouse_2026-11-29.pdf |
 | Cover Letter | Ryan_Foundoulis_CV_Affirm_Lakehouse_2026-11-29.pdf |
