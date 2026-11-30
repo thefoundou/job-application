@@ -1,0 +1,12 @@
+{
+  "date": "November 30, 2026",
+  "company": "SeatGeek",
+  "role": "Senior Software Engineer",
+  "greeting": "Dear SeatGeek hiring team,",
+  "paragraphs": [
+    "SeatGeek's mix of high-traffic onsales, inventory tracking and event matching is the kind of problem I like: business-critical systems where performance and correctness both matter. I'd like to bring that mindset to your R&D team.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and still write production code. I built an inventory search platform from scratch that unifies 4 source systems, with a Kafka-based event-driven index refresh on OpenSearch that replaced full reindexing with per-asset updates. I also architected an org-wide MCP server secured with OIDC token exchange, and I work AI-native across the development workflow.",
+    "I'm relocating to New York in March 2027 and can start right away if remote work is fine until then. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

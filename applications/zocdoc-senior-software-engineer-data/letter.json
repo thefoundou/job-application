@@ -1,0 +1,12 @@
+{
+  "date": "November 30, 2026",
+  "company": "Zocdoc",
+  "role": "Senior Software Engineer, Data",
+  "greeting": "Dear Zocdoc hiring team,",
+  "paragraphs": [
+    "Zocdoc's data platform team is building the paved road for publishing and consuming data across products, which is where my backend and event-driven work has been focused. I'd like to help build it.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I built the ETL pipeline and event-driven index refresh for a search platform unifying 4 source systems, using a transactional outbox to Kafka, a backfill of about 2.5M rows and a three-phase migration with parity checks. Earlier, I built daily Spark jobs with PostgreSQL at DIRECTV. I work in Java, Python and SQL, operate services on AWS and Kubernetes, and have used Terraform for deployments.",
+    "I'm relocating to New York in March 2027 and can start sooner if remote work is allowed until then. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

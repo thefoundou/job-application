@@ -1,0 +1,12 @@
+{
+  "date": "November 30, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (Trust Infra)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "Trust Infra's focus on embedding security into provisioning and deployment, with guardrails that keep delivery fast, matches the work I've enjoyed most recently. I'd like to bring it to Affirm.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects and own architecture and delivery. I architected an org-wide MCP server with group-based tool permissions secured by OIDC token exchange and downstream credential forwarding, built PR security-review agents that block merges until insecure code, packages or exposed secrets are fixed, and own full application delivery on Kubernetes, including CI/CD. I also took a personnel-credentialing service to production.",
+    "Affirm's remote-first setup works well for me: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}
