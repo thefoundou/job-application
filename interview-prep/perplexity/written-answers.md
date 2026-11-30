@@ -52,6 +52,11 @@ AI usage in day-to-day work (Apple):
       - User OIDC token minting, reception, management
       - App-to-App secure communication standards
 
+## 3. Perplexity Exercise (shared thread)
+
+Ryan's own thread, submitted with the SRE application on 2026-11-29:
+https://www.perplexity.ai/session/b96ec850-681b-44e3-b124-121973115987
+
 ## For the study plan: claims an interviewer is likely to probe
 
 - UCLA research: transformer-based models linking psychiatric diagnoses to genetic data;
@@ -71,3 +76,5 @@ AI usage in day-to-day work (Apple):
   query operations only, no mutations. Say it in one line if asked.
 - PR security-review agents that block merges: false positives, how overrides work.
 - Team pain point: how you keep engineers owning AI-written code (reviews, practices).
+- The Perplexity Exercise thread (section 3): be ready to walk through what you asked
+  and why, and what you would change.
