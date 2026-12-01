@@ -42,9 +42,12 @@ if [[ "$PATH_Q" == /api/study/* && "$PATH_Q" != /api/study/due* ]]; then
   REST="${PATH_Q#/api/study/}"; NAME="${REST%%/*}"; TAIL="${REST#"$NAME"}"
   PATH_Q="/api/study/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1], safe=""))' "$NAME")$TAIL"
 fi
-args=(-sS --fail-with-body -X "$METHOD" "$BASE$PATH_Q"
-  -H "CF-Access-Client-Id: $CF_ACCESS_CLIENT_ID" -H "CF-Access-Client-Secret: $CF_ACCESS_CLIENT_SECRET"
-  -H "Accept: application/json")
+args=(-sS --fail-with-body -X "$METHOD" "$BASE$PATH_Q" -H "Accept: application/json")
 [[ -n "$BODY" ]] && args+=(-H "Content-Type: application/json" --data "$BODY")
-curl "${args[@]}"
+# The service token reaches curl as a config file on stdin, not as arguments, so it never
+# shows up in `ps` or other process listings while the request runs.
+cfg_quote() { local v="${1//\\/\\\\}"; printf '"%s"' "${v//\"/\\\"}"; }
+printf 'header = %s\nheader = %s\n' \
+  "$(cfg_quote "CF-Access-Client-Id: $CF_ACCESS_CLIENT_ID")" \
+  "$(cfg_quote "CF-Access-Client-Secret: $CF_ACCESS_CLIENT_SECRET")" | curl -K - "${args[@]}"
 echo
