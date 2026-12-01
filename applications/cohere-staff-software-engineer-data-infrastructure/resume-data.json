@@ -107,7 +107,7 @@
   "skills": [
     {
       "label": "Languages",
-      "value": "Python, Java, SQL, TypeScript, JavaScript, Scala, C++"
+      "value": "Python, Go, Java, SQL, TypeScript, JavaScript, Scala, C++"
     },
     {
       "label": "Infrastructure",

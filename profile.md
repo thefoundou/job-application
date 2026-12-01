@@ -43,6 +43,7 @@ TODO: LinkedIn shows Fincons ending Jul 2025 and the headline still says Fincons
 ### Associate Software Engineer — DIRECTV (contract via PDG Consulting, now Fincons Group) (Jun 2022 – Dec 2023), Los Angeles
 Contracted full-time to DIRECTV, then moved to the Apple placement in Dec 2023. (LinkedIn skills tagged: Jenkins, Linux.)
 - Worked on Apache Spark (Scala) applications that ran daily to generate predicted TV ad engagement and viewership numbers for upcoming ad campaigns, and in turn revenue projections (Ryan, Nov 2026).
+- Wrote Go at DIRECTV (Ryan, 2026-11-30).
 - Worked to integrate Dynamic Ad Insertion (DAI) technology into DIRECTV streaming channels (Ryan, Nov 2026).
 
 ### Software Integration Engineer (Intern) — ASML (May 2021 – Sep 2021), San Diego County, CA
@@ -64,7 +65,7 @@ Graduate of the Honors Collegium Interdisciplinary Program (Pilot Class)
 TODO: relevant coursework (CS32 — OOP / data structures in C++)
 
 ## Skills
-Languages: Java, TypeScript, JavaScript, SQL, Python (all used at Apple); C++ (coursework/projects)
+Languages: Java, TypeScript, JavaScript, SQL, Python (all used at Apple); Go (used at DIRECTV; Ryan, 2026-11-30); C++ (coursework/projects)
 Backend / data: Spring Boot, GraphQL (federation), OpenSearch, Kafka, ETL, transactional outbox
 Infra: Kubernetes, CI/CD, AWS, Terraform
 Databases: PostgreSQL, Flyway
