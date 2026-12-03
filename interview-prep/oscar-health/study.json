@@ -1,0 +1,44 @@
+{
+  "glassdoor": false,
+  "intel": {
+    "summary": [
+      "Reports describe a recruiter screen, a paired coding round, then a virtual onsite with a technical deep dive, a product demo and a design exercise.",
+      "Coding reports are LeetCode-medium style; one candidate mentions a bidirectional Morse-code translator and a heaters-style problem.",
+      "A design exercise reported at senior and staff level is a pastebin-style service.",
+      "Evidence is thin and dated (search snippets only, Glassdoor pages blocked), so the plan leans on the posting and general backend prep.",
+      "The posting stresses migrations, ownership from design to completion, fault-tolerant systems and mentoring; Python, Go, Kubernetes, Grafana and BigQuery are bonus skills."
+    ],
+    "loop": [
+      {"stage": "Recruiter screen", "detail": "Standard intro and logistics, then technical rounds.", "source": "Glassdoor snippets via web search", "confidence": "low"},
+      {"stage": "Technical rounds", "detail": "Paired LeetCode-style coding, medium difficulty.", "source": "Glassdoor snippets via web search", "confidence": "medium"},
+      {"stage": "Virtual onsite", "detail": "Technical deep dive, product demo and a design exercise.", "source": "Glassdoor snippets via web search", "confidence": "medium"}
+    ],
+    "questions": [
+      {"type": "coding", "text": "Morse code translator, encode and decode.", "source": "Glassdoor snippet (staff candidate)", "confidence": "low", "roles": ["Backend"]},
+      {"type": "design", "text": "Design a pastebin-style service.", "source": "Glassdoor snippets (senior and staff candidates)", "confidence": "medium", "roles": ["Backend"]}
+    ],
+    "sources": [
+      {"title": "Oscar Health Senior Software Engineer, Backend posting", "url": "https://oscarhealth.com/careers/jobs?gh_jid=6546196"},
+      {"title": "Glassdoor Oscar Health interview review (snippet only)", "url": "https://www.glassdoor.co.in/Interview/Oscar-Health-Interview-E812257-RVW49193114.htm"},
+      {"title": "Interview Query Oscar Health software engineer guide (aggregator)", "url": "https://www.interviewquery.com/interview-guides/oscar-health-software-engineer"}
+    ]
+  },
+  "plan": {
+    "notes": ["Swaps time inside the 9 hrs/week: replaces some generic coding hours with practical medium problems and one pastebin design. Java for coding."],
+    "sections": [
+      {"id": "now", "title": "Now, while you wait", "when": "This week", "items": [
+        {"id": "string-encode-decode", "task": "Solve 3 timed string and hash-map problems, including a two-way encoder/decoder, in Java.", "minutes": 90, "why": "A Morse-style translator was reported in a coding round.", "role": "Backend"},
+        {"id": "pastebin-design", "task": "Design a pastebin service end to end: API, storage, ids, expiry, caching, scaling. Write a one-page outline.", "minutes": 90, "why": "Pastebin design was reported at senior and staff level.", "role": "Backend"},
+        {"id": "migration-story", "task": "Prepare the search index split/join migration as a story (general stories list) with plan, runbook and parity checks.", "minutes": 45, "why": "The posting stresses step-wise migrations and owning projects end to end."}
+      ]},
+      {"id": "week-a", "title": "Sprint week A: before the first technical round", "when": "After a screen is scheduled", "items": [
+        {"id": "ask-format", "task": "Ask the recruiter about round formats, languages allowed and the product demo.", "minutes": 15, "why": "The loop includes a product demo and deep dive that are unclear from reports."},
+        {"id": "medium-pairing", "task": "Do 3 LeetCode mediums out loud as if paired, 25 minutes each.", "minutes": 100, "why": "The first technical round was reported as paired LeetCode-style coding."}
+      ]},
+      {"id": "week-b", "title": "Sprint week B: before the onsite", "when": "After the first round", "items": [
+        {"id": "deep-dive-rehearse", "task": "Rehearse a 20-minute technical deep dive on the inventory search platform: tradeoffs, failure modes, metrics.", "minutes": 90, "why": "A technical deep dive was reported in the onsite."},
+        {"id": "fault-tolerant-design", "task": "Second design: a fault-tolerant event-driven pipeline with retries, idempotency and backfill.", "minutes": 90, "why": "The posting asks for fault-tolerant, scalable systems."}
+      ]}
+    ]
+  }
+}
