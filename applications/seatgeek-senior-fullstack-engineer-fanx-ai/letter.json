@@ -1,0 +1,12 @@
+{
+  "date": "December 3, 2026",
+  "company": "SeatGeek",
+  "role": "Senior Fullstack Engineer, FanX AI",
+  "greeting": "Dear SeatGeek hiring team,",
+  "paragraphs": [
+    "SeatGeek’s focus on making ticketing fast, reliable and fan-first, now with AI-powered features, is an interesting place to apply the AI tooling work I do every day.",
+    "At Apple (contract via Fincons Group) I’m tech lead for a 10-person team across 3 projects, and I’ve built an ecosystem of AI coding agents, skills and workflows integrated into each step of development and CI/CD, plus an org-wide Model Context Protocol (MCP) server secured with OIDC token exchange. I’ve also built a federated GraphQL search platform on OpenSearch and Kafka, so I’m used to tracing performance problems across distributed systems.",
+    "On the front end, my TypeScript work includes Horse Race, a real-time multiplayer web game on Cloudflare Workers with a no-framework SPA. I haven’t used React or Next.js professionally and would be upfront about that. I mentor engineers as part of my current role. I’m moving to New York in March 2027 and can work remotely until then."
+  ],
+  "closing": "Best regards,"
+}

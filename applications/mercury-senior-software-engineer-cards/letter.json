@@ -1,0 +1,12 @@
+{
+  "date": "December 3, 2026",
+  "company": "Mercury",
+  "role": "Senior Software Engineer - Cards",
+  "greeting": "Dear Mercury hiring team,",
+  "paragraphs": [
+    "Mercury’s Cards team owns the whole card, from issuance to settlement, in systems where every cent has to reconcile. That emphasis on correctness is the part of backend work I care about most.",
+    "At Apple (contract via Fincons Group) I’m tech lead for a 10-person team across 3 projects, and I still write production code. I built an event-driven index refresh using a transactional outbox to Kafka, backfilled about 2.5M rows, and led a three-phase migration with a written plan, runbook and parity checks so nothing changed for users. I also architected an org-wide MCP server secured with OIDC token exchange.",
+    "I haven’t worked in payments or Haskell and would be upfront about that, but I write TypeScript, including a real-time multiplayer game with server-enforced rules and unit-tested payout maths. I’m moving to New York in March 2027 and can start remotely sooner."
+  ],
+  "closing": "Best regards,"
+}
