@@ -1,0 +1,12 @@
+{
+  "date": "December 3, 2026",
+  "company": "Oscar Health",
+  "role": "Senior Software Engineer, Backend",
+  "greeting": "Dear Oscar Health hiring team,",
+  "paragraphs": [
+    "Oscar’s pitch of health insurance run on a full-stack technology platform fits the kind of backend work I do best: reliable services that sit under a product people depend on.",
+    "At Apple (contract via Fincons Group) I’m tech lead for a 10-person team across 3 projects, and I still write production code. I led a three-phase migration of a search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks. I also built the event-driven refresh pipeline (transactional outbox to Kafka), backfilled about 2.5M rows and replaced full reindexing with per-asset updates. On the auth side I architected an org-wide MCP server secured with OIDC token exchange and user-level permissions.",
+    "I work mostly in Java and Spring Boot, with Python and Go from earlier roles, and own Kubernetes deployments and CI/CD end to end. I’m moving to New York in March 2027 and can start sooner if remote work is allowed until then. I’d welcome a conversation about the team."
+  ],
+  "closing": "Best regards,"
+}
