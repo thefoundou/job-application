@@ -44,11 +44,15 @@ function findExistingDir(job) {
   return null;
 }
 
+// Names handed out in this run, so two jobs at one company don't get the same file name.
+const reserved = new Set();
 function outBase(folder, prefix, company, title) {
   const dir = path.join(ROOT, folder);
-  const taken = (b) => fs.existsSync(path.join(dir, `${b}.pdf`)) || fs.existsSync(path.join(dir, `${b}.docx`));
+  const taken = (b) => reserved.has(`${folder}/${b}`) || fs.existsSync(path.join(dir, `${b}.pdf`)) || fs.existsSync(path.join(dir, `${b}.docx`));
   let b = `Ryan_Foundoulis_${prefix}_${fileCo(company)}_${today}`;
   if (taken(b)) b = `Ryan_Foundoulis_${prefix}_${fileCo(company)}_${roleWord(title)}_${today}`;
+  for (let n = 2; taken(b); n++) b = `Ryan_Foundoulis_${prefix}_${fileCo(company)}_${roleWord(title)}_${n}_${today}`;
+  reserved.add(`${folder}/${b}`);
   return b;
 }
 
@@ -98,7 +102,13 @@ function payNote(j) {
 function scaffold(job) {
   job = { ...job, title: String(job.title).trim(), company: String(job.company).trim() };
   const existing = findExistingDir(job);
-  const dirName = existing || `${slug(job.company)}-${roleSlug(job.title)}`;
+  let dirName = existing;
+  if (!dirName) {
+    // A folder with this name may belong to another posting with the same title: never reuse it.
+    const base = `${slug(job.company)}-${roleSlug(job.title)}`;
+    dirName = base;
+    for (let n = 2; fs.existsSync(path.join(ROOT, 'applications', dirName, 'posting.md')); n++) dirName = `${base}-${n}`;
+  }
   const dir = path.join(ROOT, 'applications', dirName);
   fs.mkdirSync(dir, { recursive: true });
   const write = (name, text) => { const p = path.join(dir, name); if (!fs.existsSync(p)) fs.writeFileSync(p, text); };
