@@ -1,0 +1,124 @@
+{
+  "name": "Ryan Foundoulis",
+  "contact": [
+    {
+      "text": "New York, NY (relocating March 2027)"
+    },
+    {
+      "text": "(949) 939-0855"
+    },
+    {
+      "text": "rfoundoulis@gmail.com",
+      "url": "mailto:rfoundoulis@gmail.com"
+    },
+    {
+      "text": "linkedin.com/in/ryan-foundoulis",
+      "url": "https://www.linkedin.com/in/ryan-foundoulis/"
+    },
+    {
+      "text": "github.com/thefoundou",
+      "url": "https://github.com/thefoundou"
+    }
+  ],
+  "summary": "Senior backend software engineer and tech lead: 3 years on Apple’s Media & Entertainment Services engineering team, leading 10 engineers across 3 projects. Owns CI/CD, Kubernetes deployment and shared engineering tooling for distributed backend systems in Python, Java and Spring Boot on AWS. US work authorized; relocating to NYC March 2027.",
+  "sections": [
+    {
+      "title": "Experience",
+      "entries": [
+        {
+          "title": "Apple",
+          "detail": "(contract via Fincons Group), Culver City, CA",
+          "dates": "Dec 2023 – Present",
+          "positions": [
+            {
+              "title": "Lead Software Engineer",
+              "dates": "Jan 2025 – Present"
+            },
+            {
+              "title": "Software Engineer",
+              "dates": "Dec 2023 – Jan 2025"
+            }
+          ],
+          "bullets": [
+            "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
+            "Own CI/CD and Kubernetes deployment for all three projects, including pod and context management, and took a new credentialing service to production (monorepo, Kubernetes manifests, CI/CD).",
+            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation.",
+            "Built a multi-agent development workflow: architecture, developer and review agents with project-specific skills, plus PR security-review agents that block merges until insecure code, packages or exposed secrets are fixed.",
+            "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
+            "Built MCP integrations for production incident response (read-only API and database access, on-demand log ingestion); incidents that took 2 to 4 hours to triage and hot-fix are now solved within an hour.",
+            "Led a three-phase migration of the search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks.",
+            "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates."
+          ]
+        },
+        {
+          "title": "Associate Software Engineer, DIRECTV",
+          "detail": "(contract via PDG Consulting, now Fincons Group)",
+          "dates": "Jun 2022 – Dec 2023",
+          "bullets": [
+            "Built daily Spark (Scala) jobs with PostgreSQL forecasting ad viewership, engagement and revenue.",
+            "Integrated dynamic ad insertion (DAI) into DIRECTV streaming channels."
+          ]
+        },
+        {
+          "title": "Software Integration Engineer Intern, ASML",
+          "detail": "San Diego, CA",
+          "dates": "May 2021 – Sep 2021",
+          "bullets": [
+            "Built Python automation and API integrations for data retrieval and updates on the team delivering software packages to customer machines, with unit tests, in an Agile team."
+          ]
+        },
+        {
+          "title": "Bioinformatics Analyst, UCLA",
+          "detail": "Los Angeles, CA",
+          "dates": "Nov 2020 – May 2021",
+          "bullets": [
+            "Machine learning research: built NLP language models to predict psychiatric diagnoses and cross-compared their predictions with patients’ genetic sequence data."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "title": "Horse Race",
+          "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
+          "dates": "github.com/thefoundou/horse_racing",
+          "bullets": [
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
+            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "title": "University of California, Los Angeles",
+          "dates": "Jun 2022",
+          "subline": "B.S. Physics, Minor in Bioinformatics · GPA 3.77 · Honors Collegium Interdisciplinary Program (Pilot Class)",
+          "bullets": []
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Infrastructure",
+      "value": "CI/CD, Kubernetes, AWS, Terraform, Jenkins, Linux"
+    },
+    {
+      "label": "Languages",
+      "value": "Python, Java, TypeScript, JavaScript, SQL, Scala, C++"
+    },
+    {
+      "label": "Backend & data",
+      "value": "Spring Boot, PostgreSQL (Flyway), Kafka, GraphQL (federation), OpenSearch, REST APIs"
+    },
+    {
+      "label": "AI & auth",
+      "value": "Model Context Protocol (MCP) servers, AI agent tooling, OpenID Connect (OIDC) token exchange"
+    }
+  ]
+}
