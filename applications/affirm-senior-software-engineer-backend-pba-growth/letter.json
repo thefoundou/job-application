@@ -1,0 +1,12 @@
+{
+  "date": "December 10, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (PBA - Growth)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "The Powered by Affirm team builds the APIs and tools behind checkout and merchant onboarding for Affirm's largest partners. Designing APIs that other teams integrate against, and making onboarding simple, is much of what I do today.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I built a media-asset inventory platform from scratch that integrates 4 source systems behind GraphQL APIs on Apple's federated supergraph, used by product teams and AI agents. I also architected an org-wide MCP server with simple application onboarding and user-level permissions secured by OIDC token exchange. Underneath, I built an event-driven refresh (transactional outbox to Kafka) and led a three-phase data migration with no disruption, backed by a runbook and parity checks.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

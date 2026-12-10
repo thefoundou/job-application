@@ -1,0 +1,12 @@
+{
+  "date": "December 10, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (ML Feature Platform)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "Your ML Feature Platform owns the path from feature creation to serving, including the offline backfilling infrastructure, and its performance sits on Affirm's availability and latency budget. Building self-serve data platforms that other teams rely on is the work I enjoy most.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I built a media-asset inventory platform from scratch that unifies data from 4 source systems, with an ETL pipeline and an event-driven refresh (transactional outbox to Kafka). I ran a backfill of about 2.5M rows and replaced full reindexing with per-asset updates, then led a three-phase migration of the index layout with no disruption, backed by a written plan, runbook and parity checks. Earlier, at DIRECTV, I built daily Spark (Scala) jobs forecasting ad viewership and revenue.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

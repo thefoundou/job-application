@@ -1,0 +1,12 @@
+{
+  "date": "December 10, 2026",
+  "company": "Cockroach Labs",
+  "role": "Staff Software Engineer, Storage",
+  "greeting": "Dear Cockroach Labs hiring team,",
+  "paragraphs": [
+    "Storage is the foundation of CockroachDB, and the Storage team's work on Pebble and on safe rolling evolution of a live system is the kind of engineering I want to go deeper on.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I own the data layer of our search platform: I led a three-phase migration of its index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks, and built an event-driven refresh (transactional outbox to Kafka) that replaced full reindexing with per-asset updates after a backfill of about 2.5M rows. I've run PostgreSQL in production for 5 years, including schema migrations. I write Go, and I'm upfront that I haven't built an LSM-tree or storage engine myself.",
+    "I'm relocating to New York in March 2027 and can start remotely before then. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

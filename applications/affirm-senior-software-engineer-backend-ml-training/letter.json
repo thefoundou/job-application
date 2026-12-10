@@ -1,0 +1,12 @@
+{
+  "date": "December 10, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (ML Training and Serving)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "Your ML Training & Serving team builds the shared infrastructure every model at Affirm is trained and served on, with a focus on reliable platforms and developer velocity. That combination of platform engineering and making other engineers faster is what I've focused on for the past year.",
+    "For the last three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I architected an org-wide MCP server that any application can onboard onto, with user-level permissions secured by OIDC token exchange, and built multi-agent development workflows and incident-response tooling that cut triage and hot-fix time for large-release incidents from 2–4 hours to under an hour. I own application delivery on Kubernetes end to end, including CI/CD, and I led a three-phase index migration with no disruption. I haven't trained production models, though I built NLP models in research at UCLA.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}
