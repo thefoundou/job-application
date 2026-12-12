@@ -1,0 +1,12 @@
+{
+ "date": "December 12, 2026",
+ "company": "MongoDB",
+ "role": "Software Engineer 3, Agentic Integrations",
+ "greeting": "Dear MongoDB Agentic Integrations team,",
+ "paragraphs": [
+  "Making AMP capabilities callable from AI agents, with the right identity and context on every call, is close to what I build today. For the last three years I have been on Apple’s Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I have been tech lead of a 10-person team across three projects, owning architecture and still writing production code.",
+  "I architected an org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding. I then built MCP integrations for production incident response: read-only production API and database access and on-demand log ingestion, which cut triage and hot-fix time for large-release incidents from 2–4 hours to under an hour. My day-to-day languages are Java and TypeScript, with Python, and I mentor engineers and put PR security-review agents in front of merges.",
+  "I am moving to New York City in March 2027 and can start remotely before then. I would welcome the chance to talk about the team’s roadmap."
+ ],
+ "closing": "Best regards,"
+}
