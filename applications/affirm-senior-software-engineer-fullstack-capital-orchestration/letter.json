@@ -1,0 +1,12 @@
+{
+  "date": "December 13, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Fullstack (Capital Orchestration)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "The Capital Orchestration role caught my attention because it centers on reconciling every transaction across systems, partners and cash movements, which is a data-pipeline and correctness problem I enjoy. I'm applying for the Senior Software Engineer, Fullstack position.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I've been tech lead of a 10-person team across 3 projects, still writing production code. I built an inventory search platform that unifies data from 4 source systems, with an ETL pipeline, a transactional outbox to Kafka and a backfill of about 2.5M rows. At DIRECTV I worked on daily Spark jobs written in Scala. I also work with AI coding agents throughout development and CI/CD, which matches your interest in agentic coding.",
+    "I'm based in Los Angeles, can start remotely right away, and am moving to New York City in March 2027. I'd welcome the chance to talk about the team."
+  ],
+  "closing": "Best regards,\nRyan Foundoulis"
+}
