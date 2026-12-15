@@ -1,0 +1,12 @@
+{
+ "date": "December 14, 2026",
+ "company": "Affirm",
+ "role": "Senior Staff Software Engineer, Backend (Compute Platform)",
+ "greeting": "Dear Affirm Compute Platform team,",
+ "paragraphs": [
+  "A platform team that has to make a Kubernetes fleet safe for thousands of workloads is doing the kind of work I enjoy most: standards that engineers can adopt without friction. For the last three years I have been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I have been tech lead of a 10-person team across three projects.",
+  "I have owned Kubernetes applications end to end for about three years, including the full CI/CD process and pod and context management, and I took a personnel-credentialing service to production with Kubernetes manifests and CI/CD. I have used Terraform for deployments on some projects and work on AWS. I also raised our engineering standards: coverage gates, a Spring Boot upgrade across three services, CVE fixes and PR security-review agents that block merges on insecure code. I have not operated a fleet of 90+ EKS clusters, and I would rather say so plainly than stretch the truth.",
+  "I can work remotely, and I am moving to New York City in March 2027. I would welcome a conversation about the team's roadmap."
+ ],
+ "closing": "Best regards,"
+}
