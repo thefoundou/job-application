@@ -1,0 +1,12 @@
+{
+  "date": "December 13, 2026",
+  "company": "Betterment",
+  "role": "Sr. Software Engineer",
+  "greeting": "Dear Betterment hiring team,",
+  "paragraphs": [
+    "Betterment's work on trading and money-movement technology, built through clean code and lean engineering, is the kind of backend work I want to do in New York. I'm applying for the Sr. Software Engineer role.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I've been tech lead of a 10-person team across 3 projects. My core stack is Java and Spring Boot with PostgreSQL, Kafka and Kubernetes. I designed a GraphQL/OpenSearch search service, built the event-driven index refresh (transactional outbox to Kafka), and led a three-phase index migration with a written plan, runbook and parity checks, so search was never disrupted.",
+    "I'm moving to New York City in March 2027 and can start remotely before then if that works for the team. I'd be glad to talk."
+  ],
+  "closing": "Best regards,\nRyan Foundoulis"
+}

@@ -1,0 +1,12 @@
+{
+  "date": "December 13, 2026",
+  "company": "Oscar Health",
+  "role": "Senior Software Engineer, Fullstack",
+  "greeting": "Dear Oscar Health hiring team,",
+  "paragraphs": [
+    "Oscar's posting asks for engineers who lead step-wise technical migrations and own projects from design through completion, and that matches how I work. I'm applying for the Senior Software Engineer, Fullstack role.",
+    "For three years I've been on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I've been tech lead of a 10-person team across 3 projects, still writing production code. I led a three-phase migration of a search index to a split/join layout without disrupting search, and I built the Java/Spring Boot GraphQL service and the Kafka-based refresh behind it. On the TypeScript side, I built a real-time multiplayer web game on Cloudflare Workers and WebSockets. I haven't worked in health tech before and I'm keen to learn the domain.",
+    "I'm moving to New York City in March 2027 and am comfortable with the hybrid schedule once I'm there. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,\nRyan Foundoulis"
+}
