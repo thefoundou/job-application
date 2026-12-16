@@ -1,0 +1,13 @@
+{
+ "date": "December 16, 2026",
+ "company": "Hex",
+ "role": "Software Engineer, AI Agent",
+ "greeting": "Dear Hex hiring team,",
+ "paragraphs": [
+  "Hex's Agent Platform team, owning the infrastructure behind the data agents and the tooling that lets the team ship AI features quickly, is the kind of work I want to do full time. I'm a senior software engineer and tech lead, and I'm moving to New York in March 2027.",
+  "For the past three years I've worked on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), and since January 2025 I've been tech lead for a 10-person team across 3 projects. I architected an org-wide Model Context Protocol (MCP) server with user-level tool permissions, secured with OIDC token exchange. I also built MCP integrations for incident response, so large-release incidents that took 2–4 hours to triage and hot-fix are now solved within an hour. I built an AI-native development workflow with architecture, developer and review agents, and I still write production code every day.",
+  "My backend work is GraphQL, PostgreSQL and Kubernetes, and I've shipped TypeScript projects end to end. I'd be glad to talk about the agent platform.",
+  "I am authorized to work in the US and need no sponsorship."
+ ],
+ "closing": "Best regards,"
+}
