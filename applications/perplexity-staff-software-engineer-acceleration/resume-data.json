@@ -43,7 +43,6 @@
             "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD.",
             "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
             "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
-            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation.",
             "Started a personnel-credentialing service and took it to production (monorepo, Kubernetes, CI/CD).",
             "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
             "Led a three-phase migration of the search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks.",

@@ -42,7 +42,6 @@
           "bullets": [
             "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
             "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD.",
-            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation.",
             "Started a personnel-credentialing service and took it to production (monorepo, Kubernetes, CI/CD).",
             "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
             "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
@@ -86,8 +85,7 @@
           "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
           "dates": "github.com/thefoundou/horse_racing",
           "bullets": [
-            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
-            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in."
           ]
         }
       ]

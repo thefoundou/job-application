@@ -47,8 +47,7 @@
             "Architected and stood up a flexible, org-wide MCP server with simple application onboarding and user-level tool permission control, secured with OIDC token exchange and downstream credential forwarding.",
             "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD.",
             "Built and lead a media-asset inventory search platform from scratch, unifying data from 4 source systems and serving it through GraphQL, Apple’s federated GraphQL supergraph and AI agent tooling.",
-            "Designed the GraphQL/OpenSearch search service (Java, Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping.",
-            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation."
+            "Designed the GraphQL/OpenSearch search service (Java, Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping."
           ]
         },
         {
@@ -86,8 +85,7 @@
           "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
           "dates": "github.com/thefoundou/horse_racing",
           "bullets": [
-            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
-            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in."
           ]
         }
       ]

@@ -1,0 +1,12 @@
+{
+  "date": "December 17, 2026",
+  "company": "Affirm",
+  "role": "Senior Software Engineer, Backend (Workload Safety)",
+  "greeting": "Dear Affirm hiring team,",
+  "paragraphs": [
+    "The Workload Safety team turns Kubernetes best practices into standards that every team can adopt and that policy and automation enforce. I've spent the last three years owning Kubernetes applications end to end, and I'd like to bring that to Affirm's fleet.",
+    "I've spent the last three years on Apple's Media & Entertainment Services engineering team (contract via Fincons Group), where I'm tech lead for a 10-person team across 3 projects. I own the Kubernetes manifests, CI/CD and pod and context management for my services, and took a new personnel-credentialing service to production. I built incident-response tooling (read-only production API and database access, on-demand log ingestion) that cut triage and hot-fix time for large-release incidents from 2–4 hours to under an hour, and PR security-review agents that block merges until insecure code, vulnerable packages or exposed secrets are fixed. I've also led a three-phase production migration backed by a written plan, runbook and parity checks.",
+    "Affirm being remote-first fits well: I'm relocating to New York in March 2027 and can start right away. I'd welcome a conversation."
+  ],
+  "closing": "Best regards,"
+}

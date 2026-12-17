@@ -45,7 +45,6 @@
             "Tech lead for a 10-person engineering team across 3 projects: own the architecture, code and execution plans for all three, and write production code alongside the team.",
             "Designed the GraphQL/OpenSearch search service (Java, Spring Boot) with nested deliverable search, cross-source matching and title/episode grouping.",
             "Started a personnel-credentialing service and took it to production (monorepo, Kubernetes, CI/CD).",
-            "Raised engineering standards: integration test suites and coverage gates, a Spring Boot 4 upgrade across 3 services, and CVE remediation.",
             "Led a three-phase migration of the search index to a split/join layout with no disruption to search, backed by a written plan, runbook and parity checks.",
             "Built the ETL pipeline and event-driven index refresh (transactional outbox to Kafka); backfilled about 2.5M rows and replaced full reindexing with per-asset updates.",
             "Work AI-native every day: built an ecosystem of AI coding agents, skills and workflows integrated into each step of software development and CI/CD."
@@ -86,8 +85,7 @@
           "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
           "dates": "github.com/thefoundou/horse_racing",
           "bullets": [
-            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
-            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in."
           ]
         }
       ]

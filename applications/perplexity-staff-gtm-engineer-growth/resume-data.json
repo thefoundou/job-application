@@ -85,8 +85,7 @@
           "detail": "— multiplayer web game (TypeScript, Cloudflare Workers)",
           "dates": "github.com/thefoundou/horse_racing",
           "bullets": [
-            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in.",
-            "Shared rules module for client and server; payout maths unit-tested (Vitest) against the original spreadsheet."
+            "One stateful Durable Object per room holds game state, enforces every rule server-side and broadcasts over WebSockets; odds stay hidden from clients until all bets lock in."
           ]
         }
       ]
