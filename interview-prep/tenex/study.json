@@ -1,0 +1,42 @@
+{
+  "glassdoor": false,
+  "intel": {
+    "summary": [
+      "No first-hand candidate reports for Tenex's engineering loop turned up; the only Glassdoor hits were for an unrelated security role, so nothing below is a reported question.",
+      "Ryan's own mail shows a behavioral interview (Dec 15) and a live coding interview invite (Dec 18), so prepare for both now.",
+      "The posting stresses shipped production software, reliable LLM systems, and explaining decisions to a CEO or an engineer: expect practical, client-facing problems over pure puzzles.",
+      "Generic FDE loops usually run a practical coding screen on an ambiguous task, then decomposition/solution design, a project deep dive and behavioral rounds.",
+      "Ask the recruiter what the live coding round uses (language, shared doc or IDE, whether AI tools are allowed)."
+    ],
+    "loop": [
+      {"stage": "Behavioral interview", "detail": "Per Ryan's email of Dec 15; format not described publicly.", "source": "Ryan's inbox", "confidence": "medium"},
+      {"stage": "Live coding interview", "detail": "Invite received Dec 18; platform and problem type unknown.", "source": "Ryan's inbox", "confidence": "medium"},
+      {"stage": "Typical FDE loop (other companies)", "detail": "Practical coding on an unclear user-facing task, solution design, project deep dive, behavioral.", "source": "Exponent and Harvard career-services FDE guides, 2026", "confidence": "low"}
+    ],
+    "questions": [],
+    "sources": [
+      {"title": "Tenex Forward Deployed Engineer posting (careers listing)", "url": "https://www.careers-page.com/davidjoseph-co/job/5W97X76R"},
+      {"title": "Exponent: FDE interview loop", "url": "https://www.tryexponent.com/courses/forward-deployed-engineering/intro-fde-interviews/fde-loop"},
+      {"title": "Harvard FAS Career Services: FDE interview guide 2026", "url": "https://careerservices.fas.harvard.edu/blog/2026/08/01/forward-deployed-engineer-interview-the-definitive-2026-guide-fde/"},
+      {"title": "Glassdoor: TENEX.AI interviews (security role only, summary only)", "url": "https://www.glassdoor.com/Interview/TENEX-AI-Interview-Questions-E10442356.htm"}
+    ]
+  },
+  "plan": {
+    "notes": ["Swaps general-plan design and DS&A hours for practical-build and story prep while the live coding round is pending; Java stays the default, but ask whether Python is preferred."],
+    "sections": [
+      {"id": "now", "title": "Now, while you wait", "when": "Before the live coding interview", "items": [
+        {"id": "ask-recruiter-format", "task": "Ask the recruiter for the live coding format: language, environment, AI tool policy, duration.", "minutes": 10, "why": "No public reports describe this round."},
+        {"id": "build-llm-pipeline", "task": "Timed build: a small service that calls an LLM, validates structured output, retries on failure and logs results.", "minutes": 90, "why": "Posting asks for reliable LLM systems in production."},
+        {"id": "medium-drills", "task": "Solve 3 medium problems out loud (arrays/hash maps/graphs), 25 minutes each, narrating tradeoffs.", "minutes": 90, "why": "Live coding screen; general-plan coding block."},
+        {"id": "stories-leadership", "task": "Rehearse stories 1-8 from the general plan, picking the MCP server and incident-response stories for client-facing framing.", "minutes": 60, "why": "Behavioral round and 'explain decisions to a CEO' emphasis."}
+      ]},
+      {"id": "week-a", "title": "Sprint week A: before the next technical round", "when": "Once a round is scheduled", "items": [
+        {"id": "design-ai-workflow", "task": "Sketch an end-to-end design for an AI workflow for a client (data ingest, agent, evals, human review) and explain it in 10 minutes.", "minutes": 90, "why": "FDE loops typically include a decomposition/design round."},
+        {"id": "project-deep-dive", "task": "Prepare a 10-minute deep dive on the search platform or the MCP server, including tradeoffs and failures.", "minutes": 60, "why": "Project deep dives are common in FDE loops."}
+      ]},
+      {"id": "week-b", "title": "Sprint week B: before the onsite", "when": "Once an onsite is scheduled", "items": [
+        {"id": "mock-fde", "task": "Run one mock interview mixing a practical coding task and a client-scenario discussion.", "minutes": 90, "why": "Consolidation before the final loop."}
+      ]}
+    ]
+  }
+}
